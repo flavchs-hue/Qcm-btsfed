@@ -1,0 +1,8 @@
+{
+  "files": [
+    "data/froid.json",
+    "data/hydraulique.json",
+    "data/cta.json",
+    "data/electricite.json"
+  ]
+}

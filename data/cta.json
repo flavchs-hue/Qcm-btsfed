@@ -1,0 +1,1518 @@
+{
+  "matiere": "Aéraulique / CTA",
+  "questions": [
+    {
+      "id": "CTA-001",
+      "matiere": "Aéraulique / CTA",
+      "categorie": "Traitement d'air",
+      "type": "image",
+      "imageSrc": "images/cta/humidificateur_cta.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "Quel organe de CTA est représenté ici ?",
+      "choices": [
+        "Humidificateur",
+        "Filtre",
+        "Batterie chaude",
+        "Ventilateur"
+      ],
+      "answerIndex": 0,
+      "explanation": "L’humidificateur sert à augmenter l’humidité de l’air traité dans la CTA.",
+      "niveau": 1,
+      "tags": ["cta", "humidificateur", "traitement_air"]
+    },
+    {
+      "id": "CTA-002",
+      "matiere": "Aéraulique / CTA",
+      "categorie": "Traitement d'air",
+      "type": "image",
+      "imageSrc": "images/cta/humidificateur_cta.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "Dans une CTA, quel organe permet d’augmenter l’humidité de l’air ?",
+      "choices": [
+        "Humidificateur",
+        "Déshumidificateur",
+        "Registre",
+        "Batterie froide"
+      ],
+      "answerIndex": 0,
+      "explanation": "L’humidificateur ajoute de l’humidité à l’air pour atteindre la consigne hygrométrique.",
+      "niveau": 1,
+      "tags": ["cta", "humidite", "humidificateur"]
+    },
+	
+{
+  "id": "CTA-003",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/ventilateurcta.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe de CTA est représenté ici ?",
+  "choices": [
+    "Ventilateur",
+    "Filtre",
+    "Batterie chaude",
+    "Registre"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole représente un ventilateur assurant le déplacement de l’air dans la CTA.",
+  "niveau": 1,
+  "tags": ["cta", "ventilateur"]
+},
+{
+  "id": "CTA-004",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Fonctionnement CTA",
+  "type": "image",
+  "imageSrc": "images/cta/ventilateurcta.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de cet organe dans une CTA ?",
+  "choices": [
+    "Chauffer l’air",
+    "Filtrer l’air",
+    "Mettre l’air en mouvement",
+    "Humidifier l’air"
+  ],
+  "answerIndex": 2,
+  "explanation": "Le ventilateur permet d’assurer le débit d’air dans toute la centrale.",
+  "niveau": 1,
+  "tags": ["cta", "debit_air"]
+},
+
+{
+  "id": "CTA-005",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/voletcta.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe de CTA est représenté ici ?",
+  "choices": [
+    "Registre (volet)",
+    "Filtre",
+    "Ventilateur",
+    "Batterie froide"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le registre permet de moduler ou couper le débit d’air.",
+  "niveau": 1,
+  "tags": ["cta", "registre"]
+},
+{
+  "id": "CTA-006",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Fonctionnement CTA",
+  "type": "image",
+  "imageSrc": "images/cta/voletcta.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de ce composant ?",
+  "choices": [
+    "Réguler le débit d’air",
+    "Chauffer l’air",
+    "Refroidir l’air",
+    "Humidifier l’air"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le registre ajuste ou coupe le passage de l’air dans le réseau.",
+  "niveau": 1,
+  "tags": ["cta", "debit"]
+},
+
+{
+  "id": "CTA-007",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaude.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté ici ?",
+  "choices": [
+    "Batterie chaude",
+    "Batterie froide",
+    "Filtre",
+    "Ventilateur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole + indique un apport de chaleur.",
+  "niveau": 1,
+  "tags": ["cta", "batterie_chaude"]
+},
+{
+  "id": "CTA-008",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaude.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Où place-t-on généralement la batterie chaude par rapport à la batterie froide ?",
+  "choices": [
+    "Avant la batterie froide",
+    "Après la batterie froide",
+    "Toujours en entrée de CTA",
+    "Toujours en sortie de CTA"
+  ],
+  "answerIndex": 1,
+  "explanation": "On place souvent la batterie chaude après la batterie froide pour réchauffer l’air après déshumidification.",
+  "niveau": 2,
+  "tags": ["cta", "ordre_batteries"]
+},
+
+{
+  "id": "CTA-009",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriefroide.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté ici ?",
+  "choices": [
+    "Batterie froide",
+    "Batterie chaude",
+    "Filtre",
+    "Humidificateur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole - indique un refroidissement de l’air.",
+  "niveau": 1,
+  "tags": ["cta", "batterie_froide"]
+},
+{
+  "id": "CTA-010",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Fonctionnement CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriefroide.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel phénomène se produit lors du passage de l’air sur cette batterie en régime froid ?",
+  "choices": [
+    "Humidification",
+    "Déshumidification",
+    "Compression",
+    "Ionisation"
+  ],
+  "answerIndex": 1,
+  "explanation": "L’air est refroidi sous son point de rosée, ce qui provoque la condensation de l’humidité.",
+  "niveau": 2,
+  "tags": ["cta", "deshumidification"]
+},
+{
+  "id": "CTA-011",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriefroide.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe permet de réaliser la déshumidification dans une CTA ?",
+  "choices": [
+    "Batterie chaude",
+    "Batterie froide",
+    "Ventilateur",
+    "Filtre"
+  ],
+  "answerIndex": 1,
+  "explanation": "La déshumidification se fait via la batterie froide par condensation.",
+  "niveau": 2,
+  "tags": ["cta", "humidite"]
+},
+
+{
+  "id": "CTA-012",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/filtre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté ici ?",
+  "choices": [
+    "Filtre",
+    "Batterie chaude",
+    "Ventilateur",
+    "Registre"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le motif en zigzag représente un média filtrant.",
+  "niveau": 1,
+  "tags": ["cta", "filtration"]
+},
+{
+  "id": "CTA-013",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/filtre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Pourquoi place-t-on généralement le filtre en amont des batteries ?",
+  "choices": [
+    "Pour refroidir l’air",
+    "Pour protéger les batteries",
+    "Pour augmenter la pression",
+    "Pour humidifier l’air"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le filtre protège les échangeurs contre l’encrassement.",
+  "niveau": 2,
+  "tags": ["cta", "maintenance"]
+},
+
+{
+  "id": "CTA-014",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaudeelectrique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de batterie est représenté ici ?",
+  "choices": [
+    "Batterie chaude électrique",
+    "Batterie froide",
+    "Humidificateur",
+    "Filtre"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole de résistance indique une batterie électrique.",
+  "niveau": 1,
+  "tags": ["cta", "batterie_electrique"]
+},
+{
+  "id": "CTA-015",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaudeelectrique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Pourquoi peut-on placer cette batterie en début de CTA ?",
+  "choices": [
+    "Pour filtrer l’air",
+    "Pour éviter le gel des autres batteries",
+    "Pour déshumidifier l’air",
+    "Pour augmenter le débit"
+  ],
+  "answerIndex": 1,
+  "explanation": "Elle sert de protection hors gel en amont de la batterie eau.",
+  "niveau": 3,
+  "tags": ["cta", "hors_gel"]
+},
+{
+  "id": "CTA-016",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaudeelectrique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Une batterie électrique en CTA sert-elle à déshumidifier l’air ?",
+  "choices": [
+    "Oui",
+    "Non"
+  ],
+  "answerIndex": 1,
+  "explanation": "La déshumidification se fait uniquement par refroidissement (batterie froide).",
+  "niveau": 2,
+  "tags": ["cta", "piege"]
+},
+{
+  "id": "CTA-017",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Composants CTA",
+  "type": "image",
+  "imageSrc": "images/cta/clapetantiretour.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté par ce symbole ?",
+  "choices": [
+    "Clapet anti-retour",
+    "Registre motorisé",
+    "Filtre à poches",
+    "Batterie froide"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole représente un clapet anti-retour, utilisé pour empêcher le retour du fluide ou de l’air dans le sens inverse.",
+  "niveau": 1,
+  "tags": ["cta", "hydraulique", "clapet_anti_retour"]
+},
+{
+  "id": "CTA-018",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Fonctionnement CTA",
+  "type": "image",
+  "imageSrc": "images/cta/clapetantiretour.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de cet organe dans un circuit ?",
+  "choices": [
+    "Faire varier la température",
+    "Empêcher le retour inverse du fluide",
+    "Mesurer la pression",
+    "Créer une perte de charge volontaire"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le clapet anti-retour autorise l’écoulement dans un seul sens et évite les circulations inverses parasites.",
+  "niveau": 1,
+  "tags": ["cta", "hydraulique", "sens_circulation"]
+},
+{
+  "id": "CTA-019",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Batteries CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriemixte.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de batterie est représenté ici ?",
+  "choices": [
+    "Batterie chaude",
+    "Batterie froide",
+    "Batterie mixte",
+    "Batterie électrique"
+  ],
+  "answerIndex": 2,
+  "explanation": "La présence des signes + et - indique une batterie mixte, pouvant être associée à un fonctionnement chaud ou froid selon le régime prévu.",
+  "niveau": 1,
+  "tags": ["cta", "batterie_mixte"]
+},
+{
+  "id": "CTA-020",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Batteries CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriemixte.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle affirmation décrit le mieux une batterie mixte ?",
+  "choices": [
+    "Elle sert uniquement à humidifier l’air",
+    "Elle peut participer au chauffage ou au refroidissement selon le régime d’exploitation",
+    "Elle ne fonctionne qu’en tout ou rien",
+    "Elle remplace toujours une roue échangeuse"
+  ],
+  "answerIndex": 1,
+  "explanation": "Une batterie mixte est prévue pour fonctionner en chaud ou en froid selon l’installation et le mode de fonctionnement retenu.",
+  "niveau": 2,
+  "tags": ["cta", "batterie_mixte", "chaud_froid"]
+},
+{
+  "id": "CTA-021",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Mesures et contrôle",
+  "type": "image",
+  "imageSrc": "images/cta/deltapressionfiltre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que représente ce symbole placé de part et d’autre d’un organe ?",
+  "choices": [
+    "Une sonde de température",
+    "Une mesure de pression absolue",
+    "Une mesure de pression différentielle",
+    "Un thermostat antigel"
+  ],
+  "answerIndex": 2,
+  "explanation": "Le symbole ΔP représente une mesure de pression différentielle entre deux points.",
+  "niveau": 1,
+  "tags": ["cta", "delta_p", "mesure"]
+},
+{
+  "id": "CTA-022",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/cta/deltapressionfiltre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Lorsqu’un ΔP mesuré aux bornes d’un filtre augmente fortement, cela indique le plus souvent que :",
+  "choices": [
+    "Le filtre est plus propre",
+    "Le ventilateur tourne trop vite",
+    "Le filtre s’encrasse",
+    "La batterie chaude est en défaut"
+  ],
+  "answerIndex": 2,
+  "explanation": "Une hausse de la pression différentielle à travers un filtre traduit généralement son encrassement.",
+  "niveau": 2,
+  "tags": ["cta", "filtre", "encrassement", "delta_p"]
+},
+{
+  "id": "CTA-023",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Maintenance CTA",
+  "type": "image",
+  "imageSrc": "images/cta/deltapressionfiltre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Pourquoi installe-t-on souvent cette mesure sur un filtre de CTA ?",
+  "choices": [
+    "Pour connaître directement l’humidité absolue",
+    "Pour piloter l’humidificateur",
+    "Pour surveiller l’état de colmatage du filtre",
+    "Pour commander le sens de rotation du ventilateur"
+  ],
+  "answerIndex": 2,
+  "explanation": "La pression différentielle est un moyen classique de suivi de l’encrassement des filtres.",
+  "niveau": 2,
+  "tags": ["cta", "maintenance", "filtre", "delta_p"]
+},
+{
+  "id": "CTA-024",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/cta/filtrepoche.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe de CTA est représenté ici ?",
+  "choices": [
+    "Filtre à poches",
+    "Clapet coupe-feu",
+    "Batterie froide",
+    "Silencieux"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole représente un filtre à poches, très courant en CTA.",
+  "niveau": 1,
+  "tags": ["cta", "filtre_poche", "filtration"]
+},
+{
+  "id": "CTA-025",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/cta/filtrepoche.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle affirmation est correcte concernant ce filtre ?",
+  "choices": [
+    "Il sert principalement à neutraliser les odeurs par adsorption",
+    "Il est couramment utilisé pour la filtration particulaire en CTA",
+    "Il permet de déshumidifier l’air",
+    "Il remplace une batterie chaude"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le filtre à poches est destiné à la filtration particulaire de l’air dans les installations de ventilation et CTA.",
+  "niveau": 2,
+  "tags": ["cta", "filtre_poche", "particules"]
+},
+{
+  "id": "CTA-026",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/cta/filtrecharbon.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté ici ?",
+  "choices": [
+    "Filtre à poches",
+    "Filtre à charbon actif",
+    "Séparateur de gouttelettes",
+    "Batterie électrique"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le symbole correspond à un filtre à charbon actif, utilisé pour la filtration moléculaire.",
+  "niveau": 1,
+  "tags": ["cta", "charbon_actif", "filtration"]
+},
+{
+  "id": "CTA-027",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/cta/filtrecharbon.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de ce filtre ?",
+  "choices": [
+    "Retirer principalement les odeurs, COV et gaz",
+    "Augmenter le débit d’air",
+    "Réchauffer l’air soufflé",
+    "Mesurer la perte de charge"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le charbon actif est surtout utilisé pour adsorber les odeurs et certains polluants gazeux.",
+  "niveau": 2,
+  "tags": ["cta", "charbon_actif", "odeurs", "cov"]
+},
+{
+  "id": "CTA-028",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/filtrecharbon.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel piège classique faut-il éviter avec ce filtre ?",
+  "choices": [
+    "Croire qu’il sert d’abord à arrêter les grosses poussières",
+    "Croire qu’il provoque une déshumidification",
+    "Croire qu’il empêche le gel d’une batterie à eau",
+    "Croire qu’il remplace un ventilateur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le filtre à charbon actif vise d’abord les odeurs et polluants gazeux ; la filtration grossière est assurée par d’autres étages.",
+  "niveau": 2,
+  "tags": ["cta", "piege", "charbon_actif"]
+},
+{
+  "id": "CTA-029",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Traitement d'air",
+  "type": "image",
+  "imageSrc": "images/cta/reprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel principe est représenté par ce schéma ?",
+  "choices": [
+    "La déshumidification sur batterie froide",
+    "Le mélange air neuf / air repris",
+    "La filtration absolue",
+    "Le chauffage par batterie électrique"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le schéma représente une zone de mélange entre air neuf et air repris dans une CTA.",
+  "niveau": 1,
+  "tags": ["cta", "melange_air", "air_neuf", "air_repris"]
+},
+{
+  "id": "CTA-030",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Traitement d'air",
+  "type": "image",
+  "imageSrc": "images/cta/reprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est l’intérêt principal de cette zone de mélange dans une CTA ?",
+  "choices": [
+    "Augmenter directement l’humidité absolue",
+    "Mélanger une partie de l’air repris avec l’air neuf pour limiter les besoins énergétiques tout en assurant le renouvellement d’air",
+    "Créer une pression positive dans le local",
+    "Assurer la déshumidification sans batterie froide"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le mélange permet de profiter d’une partie de l’air repris tout en introduisant l’air neuf nécessaire.",
+  "niveau": 2,
+  "tags": ["cta", "melange_air", "reprise", "air_neuf"]
+},
+{
+  "id": "CTA-031",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/reprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sans batterie ni autre traitement, la température d’un air mélangé ressort :",
+  "choices": [
+    "Toujours plus chaude que les deux airs entrants",
+    "Toujours plus froide que les deux airs entrants",
+    "Comprise entre les températures des deux flux mélangés",
+    "Toujours égale à l’air neuf"
+  ],
+  "answerIndex": 2,
+  "explanation": "La température de mélange se situe entre celles des deux flux, selon leurs débits respectifs.",
+  "niveau": 2,
+  "tags": ["cta", "melange_air", "temperature_melange"]
+},
+{
+  "id": "CTA-032",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Récupération d'énergie",
+  "type": "image",
+  "imageSrc": "images/cta/roueechangeuse.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté ici ?",
+  "choices": [
+    "Roue échangeuse",
+    "Ventilateur centrifuge",
+    "Batterie mixte",
+    "Humidificateur vapeur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma représente une roue échangeuse utilisée pour récupérer de l’énergie entre deux flux d’air.",
+  "niveau": 1,
+  "tags": ["cta", "roue_echangeuse", "recuperation_energie"]
+},
+{
+  "id": "CTA-033",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Récupération d'énergie",
+  "type": "image",
+  "imageSrc": "images/cta/roueechangeuse.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet organe ?",
+  "choices": [
+    "Mélanger directement l’air extrait et l’air neuf",
+    "Récupérer de l’énergie entre l’air extrait/repris et l’air neuf",
+    "Détruire les odeurs par charbon actif",
+    "Mesurer le débit d’air"
+  ],
+  "answerIndex": 1,
+  "explanation": "La roue échangeuse permet de récupérer une partie de l’énergie de l’air extrait pour préchauffer ou prérefroidir l’air neuf.",
+  "niveau": 2,
+  "tags": ["cta", "recuperation_energie", "roue_echangeuse"]
+},
+{
+  "id": "CTA-034",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/roueechangeuse.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle affirmation est correcte à propos d’une roue échangeuse ?",
+  "choices": [
+    "Elle assure toujours un mélange franc des deux flux d’air",
+    "Elle peut offrir un rendement de récupération élevé, typiquement autour de 80 à 85 %",
+    "Elle ne fonctionne qu’en chauffage",
+    "Elle remplace obligatoirement une batterie froide"
+  ],
+  "answerIndex": 1,
+  "explanation": "Une roue échangeuse a pour objectif la récupération d’énergie avec une efficacité souvent élevée selon la technologie et les conditions.",
+  "niveau": 3,
+  "tags": ["cta", "roue_echangeuse", "rendement"]
+},
+{
+  "id": "CTA-035",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique de régulation",
+  "type": "image",
+  "imageSrc": "images/cta/variationdebit.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de montage hydraulique est représenté ici ?",
+  "choices": [
+    "Montage en variation de débit",
+    "Montage en variation de température",
+    "Montage en détente directe",
+    "Montage avec roue échangeuse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma correspond à un montage où l’on module la puissance en faisant varier le débit d’eau.",
+  "niveau": 1,
+  "tags": ["cta", "hydraulique", "variation_debit"]
+},
+{
+  "id": "CTA-036",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique de régulation",
+  "type": "image",
+  "imageSrc": "images/cta/variationdebit.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce type de montage, la puissance de l’émetteur est surtout ajustée en agissant sur :",
+  "choices": [
+    "Le débit d’eau traversant l’émetteur",
+    "La tension d’alimentation du ventilateur",
+    "L’humidité relative de l’air neuf",
+    "La pression atmosphérique"
+  ],
+  "answerIndex": 0,
+  "explanation": "En variation de débit, on fait varier le débit d’eau dans l’émetteur pour moduler la puissance.",
+  "niveau": 2,
+  "tags": ["cta", "hydraulique", "debit_eau"]
+},
+{
+  "id": "CTA-037",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/variationdebit.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle affirmation décrit le mieux ce montage ?",
+  "choices": [
+    "On garde surtout un débit d’eau quasi constant et on varie uniquement la température d’eau",
+    "On module la puissance par variation du débit dans l’émetteur, la température de départ production n’étant pas la grandeur principalement réglée à ce niveau",
+    "On déshumidifie l’air par simple réduction de débit",
+    "Il s’agit nécessairement d’un montage tout ou rien"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le principe recherché est bien la variation du débit d’eau dans l’émetteur, pas la variation locale de sa température de départ.",
+  "niveau": 3,
+  "tags": ["cta", "variation_debit", "piege"]
+},
+{
+  "id": "CTA-038",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique de régulation",
+  "type": "image",
+  "imageSrc": "images/cta/variationtemperature.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de montage est représenté ici ?",
+  "choices": [
+    "Montage en variation de température",
+    "Montage en variation de débit",
+    "Montage frigorifique à détente directe",
+    "Montage de filtration terminale"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce schéma correspond à un montage où l’on agit principalement sur la température de l’eau envoyée à l’émetteur.",
+  "niveau": 1,
+  "tags": ["cta", "hydraulique", "variation_temperature"]
+},
+{
+  "id": "CTA-039",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique de régulation",
+  "type": "image",
+  "imageSrc": "images/cta/variationtemperature.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce type de montage, la puissance de l’émetteur est surtout modulée par :",
+  "choices": [
+    "La variation de la température d’eau envoyée à l’émetteur",
+    "La vitesse de rotation de la roue échangeuse",
+    "La variation de la pression atmosphérique",
+    "La mesure de ΔP du filtre"
+  ],
+  "answerIndex": 0,
+  "explanation": "En variation de température, on garde généralement un débit proche du constant et on agit surtout sur la température d’eau.",
+  "niveau": 2,
+  "tags": ["cta", "hydraulique", "temperature_eau"]
+},
+{
+  "id": "CTA-040",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/variationtemperature.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle différence clé avec un montage en variation de débit faut-il retenir ?",
+  "choices": [
+    "Ici, on cherche surtout à garder un débit d’eau quasi constant dans l’émetteur",
+    "Ici, on déshumidifie automatiquement l’air",
+    "Ici, le filtre remplace la vanne",
+    "Ici, la roue échangeuse devient inutile"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le montage en variation de température se distingue par une logique de débit plutôt constant et une modulation par la température d’eau.",
+  "niveau": 3,
+  "tags": ["cta", "variation_temperature", "comparaison"]
+},
+{
+  "id": "CTA-041",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Pieges de conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaudeelectrique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans une CTA, lorsqu’une batterie électrique est placée avant une batterie hydraulique chaude, quel est souvent son rôle principal ?",
+  "choices": [
+    "Déshumidifier l’air",
+    "Assurer un préchauffage / hors gel pour protéger la batterie hydraulique",
+    "Mesurer le débit d’air",
+    "Remplacer le filtre final"
+  ],
+  "answerIndex": 1,
+  "explanation": "Placée en amont d’une batterie à eau, une batterie électrique peut être utilisée en sécurité hors gel / préchauffage.",
+  "niveau": 3,
+  "tags": ["cta", "batterie_electrique", "hors_gel", "batterie_hydraulique"]
+},
+{
+  "id": "CTA-042",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Pieges de conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/batteriechaudeelectrique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans une CTA, lorsqu’une batterie électrique est placée après une batterie froide, sa fonction principale est généralement de :",
+  "choices": [
+    "Déshumidifier directement l’air",
+    "Réchauffer l’air après déshumidification pour éviter un soufflage trop froid",
+    "Filtrer les particules fines",
+    "Créer le mélange air neuf / air repris"
+  ],
+  "answerIndex": 1,
+  "explanation": "La déshumidification est réalisée par la batterie froide ; la batterie électrique aval sert de post-chauffage.",
+  "niveau": 3,
+  "tags": ["cta", "batterie_electrique", "post_chauffage", "deshumidification"]
+},
+{
+  "id": "CTA-043",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Pieges BTS",
+  "type": "image",
+  "imageSrc": "images/cta/batteriefroide.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans une CTA classique de déshumidification, quel organe enlève réellement l’humidité de l’air ?",
+  "choices": [
+    "La batterie électrique de post-chauffage",
+    "La batterie froide",
+    "Le filtre à charbon actif",
+    "Le registre de mélange"
+  ],
+  "answerIndex": 1,
+  "explanation": "La batterie froide refroidit l’air sous son point de rosée et provoque la condensation de l’humidité ; le post-chauffage ne fait que réchauffer l’air ensuite.",
+  "niveau": 3,
+  "tags": ["cta", "batterie_froide", "deshumidification", "piege"]
+},
+{
+  "id": "CTA-044",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Schéma complet CTA",
+  "type": "image",
+  "imageSrc": "images/cta/ctabasique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de schéma est représenté ici ?",
+  "choices": [
+    "Une CTA basique sans reprise",
+    "Une CTA avec roue échangeuse",
+    "Une CTA avec tunnel de reprise et mélange",
+    "Une CTA double flux avec récupération rotative"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre une CTA simple : entrée d’air neuf, filtration, batterie chaude puis ventilateur, sans tunnel de reprise.",
+  "niveau": 1,
+  "tags": ["cta", "schema_complet", "cta_basique"]
+},
+{
+  "id": "CTA-045",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Ordre des organes",
+  "type": "image",
+  "imageSrc": "images/cta/ctabasique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans le sens de circulation de l’air, quel est l’ordre correct des organes sur ce schéma ?",
+  "choices": [
+    "Ventilateur → batterie chaude → filtre → volet d’air",
+    "Volet d’air → filtre → batterie chaude → ventilateur",
+    "Filtre → ventilateur → batterie chaude → volet d’air",
+    "Volet d’air → batterie chaude → filtre → ventilateur"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sur cette CTA basique, l’air traverse successivement le volet, le filtre, la batterie chaude puis le ventilateur.",
+  "niveau": 2,
+  "tags": ["cta", "ordre_organes", "cta_basique"]
+},
+{
+  "id": "CTA-046",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/ctabasique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Pourquoi place-t-on généralement le filtre avant la batterie chaude sur ce type de CTA ?",
+  "choices": [
+    "Pour augmenter la pression du ventilateur",
+    "Pour protéger la batterie contre l’encrassement",
+    "Pour déshumidifier l’air",
+    "Pour remplacer un registre"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le filtre est placé en amont pour limiter l’encrassement de la batterie et préserver les échanges thermiques.",
+  "niveau": 2,
+  "tags": ["cta", "filtre", "batterie_chaude", "conception"]
+},
+{
+  "id": "CTA-047",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Traitement d'air",
+  "type": "image",
+  "imageSrc": "images/cta/ctabasique.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de la batterie représentée sur ce schéma ?",
+  "choices": [
+    "Refroidir et déshumidifier l’air",
+    "Chauffer l’air soufflé",
+    "Récupérer l’énergie de l’air extrait",
+    "Neutraliser les odeurs"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le symbole + indique une batterie chaude destinée à réchauffer l’air avant soufflage.",
+  "niveau": 1,
+  "tags": ["cta", "batterie_chaude", "chauffage_air"]
+},
+{
+  "id": "CTA-048",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Schéma complet CTA",
+  "type": "image",
+  "imageSrc": "images/cta/ctarepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel principe de récupération est représenté sur ce schéma ?",
+  "choices": [
+    "Mélange direct air neuf / air repris",
+    "Récupération par roue échangeuse via tunnel de reprise",
+    "Refroidissement direct par batterie froide",
+    "Humidification par pulvérisation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le schéma montre une récupération d’énergie par roue échangeuse avec un tunnel de reprise séparé.",
+  "niveau": 1,
+  "tags": ["cta", "roue_echangeuse", "tunnel_reprise", "recuperation_energie"]
+},
+{
+  "id": "CTA-049",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Récupération d'énergie",
+  "type": "image",
+  "imageSrc": "images/cta/ctarepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce schéma, l’air repris est-il mélangé directement à l’air neuf ?",
+  "choices": [
+    "Oui, systématiquement",
+    "Non, les deux flux restent séparés dans l’échangeur",
+    "Oui, mais uniquement à pleine vitesse ventilateur",
+    "Oui, seulement en mode été"
+  ],
+  "answerIndex": 1,
+  "explanation": "Avec une roue échangeuse, on récupère de l’énergie entre les flux sans faire un mélange direct comme dans une boîte de mélange.",
+  "niveau": 2,
+  "tags": ["cta", "roue_echangeuse", "melange_air", "piege"]
+},
+{
+  "id": "CTA-050",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Récupération d'énergie",
+  "type": "image",
+  "imageSrc": "images/cta/ctarepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle du tunnel de reprise sur ce schéma ?",
+  "choices": [
+    "Refroidir l’eau de la batterie chaude",
+    "Faire circuler l’air repris/extrait vers la roue de récupération",
+    "Créer la déshumidification par condensation",
+    "Servir de silencieux terminal"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le tunnel de reprise permet de faire passer l’air repris dans le circuit supérieur afin de récupérer son énergie.",
+  "niveau": 2,
+  "tags": ["cta", "tunnel_reprise", "air_repris"]
+},
+{
+  "id": "CTA-051",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Récupération d'énergie",
+  "type": "image",
+  "imageSrc": "images/cta/ctarepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel avantage principal apporte la roue échangeuse sur cette CTA ?",
+  "choices": [
+    "Elle augmente directement le débit d’air neuf",
+    "Elle récupère une partie de l’énergie de l’air repris pour prétraiter l’air neuf",
+    "Elle remplace totalement la batterie chaude",
+    "Elle sert uniquement à filtrer l’air repris"
+  ],
+  "answerIndex": 1,
+  "explanation": "La roue échangeuse permet de préchauffer ou prérefroidir l’air neuf grâce à l’énergie contenue dans l’air repris/extrait.",
+  "niveau": 2,
+  "tags": ["cta", "roue_echangeuse", "recuperation_energie"]
+},
+{
+  "id": "CTA-052",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/ctarepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Par rapport à une CTA avec mélange direct, que faut-il retenir ici ?",
+  "choices": [
+    "Ici, le traitement repose sur un mélange franc des masses d’air",
+    "Ici, la récupération se fait sans boîte de mélange principale",
+    "Ici, l’air repris passe toujours dans la batterie chaude",
+    "Ici, il n’y a jamais de ventilateur de reprise"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le principe mis en avant ici est la récupération par roue, pas le mélange direct des flux d’air.",
+  "niveau": 3,
+  "tags": ["cta", "roue_echangeuse", "melange_vs_recuperation", "piege"]
+},
+{
+  "id": "CTA-053",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Schéma complet CTA",
+  "type": "image",
+  "imageSrc": "images/cta/ctareprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel principe est représenté sur ce schéma ?",
+  "choices": [
+    "Une CTA avec reprise et mélange direct d’air",
+    "Une CTA avec roue échangeuse sans mélange",
+    "Une CTA tout air neuf sans reprise",
+    "Une CTA avec humidificateur vapeur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre un tunnel de reprise qui revient se mélanger à l’air neuf avant les organes de traitement.",
+  "niveau": 1,
+  "tags": ["cta", "melange_air", "reprise", "schema_complet"]
+},
+{
+  "id": "CTA-054",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Traitement d'air",
+  "type": "image",
+  "imageSrc": "images/cta/ctareprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce schéma, l’air repris sert principalement à :",
+  "choices": [
+    "Être rejeté sans aucune récupération",
+    "Se mélanger à l’air neuf pour réduire la charge de chauffage",
+    "Déshumidifier directement l’air neuf",
+    "Remplacer la filtration"
+  ],
+  "answerIndex": 1,
+  "explanation": "Une partie de l’air repris est réintroduite dans le flux d’air neuf afin de limiter les besoins énergétiques.",
+  "niveau": 2,
+  "tags": ["cta", "air_repris", "melange_air", "energie"]
+},
+{
+  "id": "CTA-055",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/ctareprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle différence essentielle avec une roue échangeuse faut-il retenir ?",
+  "choices": [
+    "Ici, il y a un mélange direct des flux d’air",
+    "Ici, il n’y a jamais de ventilateur",
+    "Ici, la batterie chaude devient inutile",
+    "Ici, l’air repris ne circule jamais dans un tunnel"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dans une CTA avec mélange, les masses d’air se mélangent directement, contrairement à une récupération par échangeur séparant les flux.",
+  "niveau": 3,
+  "tags": ["cta", "melange_air", "roue_echangeuse", "piege"]
+},
+{
+  "id": "CTA-056",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Thermique de l'air",
+  "type": "image",
+  "imageSrc": "images/cta/ctareprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sans autre traitement, la température de l’air mélangé en sortie de zone de mélange est :",
+  "choices": [
+    "Toujours égale à celle de l’air neuf",
+    "Toujours supérieure à celle de l’air repris",
+    "Comprise entre la température de l’air neuf et celle de l’air repris",
+    "Toujours égale à la consigne de soufflage"
+  ],
+  "answerIndex": 2,
+  "explanation": "La température de mélange dépend des débits et des températures des deux flux, et se situe entre les deux.",
+  "niveau": 2,
+  "tags": ["cta", "melange_air", "temperature_melange"]
+},
+{
+  "id": "CTA-057",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Ordre des organes",
+  "type": "image",
+  "imageSrc": "images/cta/ctareprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sur le flux principal de soufflage, quel organe de traitement est placé après la zone de mélange ?",
+  "choices": [
+    "Une batterie chaude",
+    "Une roue échangeuse",
+    "Un filtre à charbon actif",
+    "Un séparateur de gouttelettes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sur ce schéma, après le mélange, l’air passe sur une batterie chaude avant le ventilateur de soufflage.",
+  "niveau": 2,
+  "tags": ["cta", "ordre_organes", "batterie_chaude", "melange_air"]
+},
+{
+  "id": "CTA-058",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel ensemble est représenté sous la batterie de ce schéma ?",
+  "choices": [
+    "Un circuit hydraulique alimentant une batterie chaude",
+    "Un circuit frigorifique direct sur évaporateur",
+    "Un circuit d’humidification adiabatique",
+    "Un circuit de filtration absolue"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre clairement une batterie chaude reliée à un générateur et à un circuit hydraulique fermé.",
+  "niveau": 1,
+  "tags": ["cta", "hydraulique", "batterie_chaude", "schema_complet"]
+},
+{
+  "id": "CTA-059",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe assure la circulation de l’eau dans ce circuit ?",
+  "choices": [
+    "Le vase d’expansion",
+    "La soupape de sécurité",
+    "Le circulateur",
+    "Le filtre à air"
+  ],
+  "answerIndex": 2,
+  "explanation": "Le circulateur est la pompe du circuit hydraulique fermé.",
+  "niveau": 1,
+  "tags": ["cta", "hydraulique", "circulateur"]
+},
+{
+  "id": "CTA-060",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Sécurité hydraulique",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quels sont les deux organes de sécurité / stabilité les plus évidents sur ce schéma hydraulique ?",
+  "choices": [
+    "Clapet anti-retour et sonde hygrométrique",
+    "Soupape de sécurité et vase d’expansion",
+    "Batterie froide et filtre à poches",
+    "Registre motorisé et ventilateur"
+  ],
+  "answerIndex": 1,
+  "explanation": "On voit une soupape de sécurité côté générateur et un vase d’expansion sur le circuit hydraulique.",
+  "niveau": 2,
+  "tags": ["cta", "hydraulique", "soupape", "vase_expansion", "securite"]
+},
+{
+  "id": "CTA-061",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de la vanne 3 voies sur ce type de montage ?",
+  "choices": [
+    "Mesurer le débit d’air",
+    "Mélanger / répartir l’eau pour réguler la puissance de la batterie",
+    "Remplacer le circulateur",
+    "Filtrer les boues du circuit"
+  ],
+  "answerIndex": 1,
+  "explanation": "La vanne 3 voies sert à réguler la puissance transmise par la batterie en modulant le mélange ou la répartition du débit d’eau.",
+  "niveau": 2,
+  "tags": ["cta", "hydraulique", "vanne_3_voies", "regulation"]
+},
+{
+  "id": "CTA-062",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Régulation hydraulique",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sur ce type de montage avec vanne 3 voies et circulateur, quelle logique de régulation est la plus classique ?",
+  "choices": [
+    "Variation de température d’eau avec débit quasi constant dans la batterie",
+    "Variation de débit d’air par registre motorisé",
+    "Déshumidification par détente directe",
+    "Variation de pression absolue du réseau"
+  ],
+  "answerIndex": 0,
+  "explanation": "Une vanne 3 voies associée à un circulateur sur la boucle de batterie correspond classiquement à une régulation par variation de température.",
+  "niveau": 3,
+  "tags": ["cta", "hydraulique", "variation_temperature", "vanne_3_voies", "circulateur"]
+},
+{
+  "id": "CTA-063",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Ordre des batteries",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Si l’on ajoutait une batterie froide de déshumidification sur cette CTA, où la placerait-on le plus logiquement par rapport à la batterie chaude ?",
+  "choices": [
+    "Après la batterie chaude",
+    "Avant la batterie chaude",
+    "Après le ventilateur uniquement",
+    "Dans le circuit hydraulique du générateur"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pour déshumidifier, on place classiquement la batterie froide avant la batterie chaude, cette dernière servant ensuite au réchauffage si nécessaire.",
+  "niveau": 3,
+  "tags": ["cta", "ordre_batteries", "batterie_froide", "batterie_chaude", "deshumidification"]
+},
+{
+  "id": "CTA-064",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Pieges de conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Si l’on ajoute une batterie électrique en amont d’une batterie chaude hydraulique, quel est souvent son rôle principal ?",
+  "choices": [
+    "Déshumidifier l’air",
+    "Faire du hors gel / préchauffage pour protéger la batterie à eau",
+    "Mesurer la pression différentielle",
+    "Remplacer le filtre"
+  ],
+  "answerIndex": 1,
+  "explanation": "Une batterie électrique placée avant une batterie à eau sert souvent de sécurité hors gel ou de préchauffage.",
+  "niveau": 3,
+  "tags": ["cta", "batterie_electrique", "hors_gel", "batterie_hydraulique"]
+},
+{
+  "id": "CTA-065",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Pieges de conception CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemabatteriecomplet.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Si l’on place une batterie électrique après une batterie froide dans une CTA de traitement d’air, son rôle principal est de :",
+  "choices": [
+    "Déshumidifier l’air",
+    "Faire le post-chauffage après déshumidification",
+    "Remplacer la roue échangeuse",
+    "Protéger le vase d’expansion"
+  ],
+  "answerIndex": 1,
+  "explanation": "La déshumidification est faite par la batterie froide ; la batterie électrique aval sert au réchauffage pour éviter un soufflage trop froid.",
+  "niveau": 3,
+  "tags": ["cta", "batterie_electrique", "post_chauffage", "deshumidification", "piege"]
+},
+{
+  "id": "CTA-066",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Schéma complet CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydrorepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de CTA complète est représenté ici ?",
+  "choices": [
+    "CTA avec reprise par mélange direct et sans récupération",
+    "CTA avec roue échangeuse, tunnel de reprise et batterie chaude hydraulique",
+    "CTA simple flux sans batterie",
+    "CTA avec humidificateur et charbon actif uniquement"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le schéma combine une récupération par roue échangeuse et une batterie chaude raccordée à un circuit hydraulique.",
+  "niveau": 1,
+  "tags": ["cta", "schema_complet", "roue_echangeuse", "hydraulique"]
+},
+{
+  "id": "CTA-067",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Récupération d'énergie",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydrorepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce schéma complet, la récupération d’énergie se fait principalement grâce à :",
+  "choices": [
+    "La vanne 3 voies",
+    "La batterie chaude",
+    "La roue échangeuse dans le tunnel de reprise",
+    "Le vase d’expansion"
+  ],
+  "answerIndex": 2,
+  "explanation": "La récupération d’énergie entre air repris et air neuf est assurée par la roue échangeuse.",
+  "niveau": 2,
+  "tags": ["cta", "roue_echangeuse", "recuperation_energie", "tunnel_reprise"]
+},
+{
+  "id": "CTA-068",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydrorepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que faut-il retenir à propos du mélange d’air sur ce schéma ?",
+  "choices": [
+    "L’air repris est directement injecté dans l’air neuf par une boîte de mélange",
+    "Il n’y a pas de mélange direct principal des flux ; l’énergie est récupérée par échange",
+    "Le mélange se fait dans la batterie chaude",
+    "Le mélange se fait dans le vase d’expansion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le schéma est explicitement basé sur une roue échangeuse et non sur une boîte de mélange d’air.",
+  "niveau": 3,
+  "tags": ["cta", "melange_air", "roue_echangeuse", "piege"]
+},
+{
+  "id": "CTA-069",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Régulation hydraulique",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydrorepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Le schéma hydraulique associé est annoté comme une régulation de débit. Dans ce cas, la puissance de la batterie est principalement modulée en agissant sur :",
+  "choices": [
+    "Le débit d’eau qui traverse la batterie",
+    "La tension d’alimentation du ventilateur",
+    "Le taux de poussière du filtre",
+    "La pression atmosphérique extérieure"
+  ],
+  "answerIndex": 0,
+  "explanation": "En régulation de débit, on agit d’abord sur le débit d’eau à travers l’émetteur pour faire varier la puissance.",
+  "niveau": 3,
+  "tags": ["cta", "hydraulique", "variation_debit", "batterie_chaude"]
+},
+{
+  "id": "CTA-070",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydrorepriseroue.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce schéma complet, quels organes hydrauliques repère-t-on clairement autour du générateur ?",
+  "choices": [
+    "Circulateur, vanne 3 voies, soupape de sécurité, vase d’expansion",
+    "Détendeur, évaporateur, compresseur, séparateur d’huile",
+    "Anémomètre, humidificateur, clapet anti-retour, silencieux",
+    "Filtre absolu, pressostat d’air, thermostat d’ambiance, sonde CO2"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre bien les principaux organes hydrauliques de la boucle de chauffage de la batterie.",
+  "niveau": 2,
+  "tags": ["cta", "hydraulique", "circulateur", "vanne_3_voies", "soupape", "vase_expansion"]
+},
+{
+  "id": "CTA-071",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Schéma complet CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydroreprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de CTA complète est représenté ici ?",
+  "choices": [
+    "CTA avec roue échangeuse uniquement",
+    "CTA avec reprise et mélange d’air, plus batterie chaude hydraulique",
+    "CTA sans batterie ni ventilateur",
+    "CTA avec seul filtre à charbon actif"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le schéma montre une reprise avec mélange direct d’air et une batterie chaude alimentée hydrauliquement.",
+  "niveau": 1,
+  "tags": ["cta", "schema_complet", "melange_air", "hydraulique"]
+},
+{
+  "id": "CTA-072",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Traitement d'air",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydroreprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce schéma, le tunnel de reprise sert principalement à :",
+  "choices": [
+    "Amener l’air repris vers une zone de mélange avec l’air neuf",
+    "Refroidir l’eau du générateur",
+    "Mesurer la pression différentielle du filtre",
+    "Assurer la détente d’un fluide frigorigène"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ici, la reprise revient vers une zone de mélange où elle se combine avec l’air neuf.",
+  "niveau": 2,
+  "tags": ["cta", "tunnel_reprise", "melange_air", "air_repris"]
+},
+{
+  "id": "CTA-073",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Piege BTS",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydroreprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Par rapport à une CTA avec roue échangeuse, quel énoncé est juste pour ce schéma ?",
+  "choices": [
+    "La récupération se fait surtout par échange indirect sans mélange de masse",
+    "Le principe principal est ici le mélange direct d’une partie de l’air repris avec l’air neuf",
+    "Il n’existe pas de ventilateur de reprise",
+    "La batterie chaude est remplacée par la reprise"
+  ],
+  "answerIndex": 1,
+  "explanation": "Contrairement à une roue échangeuse, ce montage repose d’abord sur le mélange d’air repris et d’air neuf.",
+  "niveau": 3,
+  "tags": ["cta", "melange_air", "roue_echangeuse", "piege"]
+},
+{
+  "id": "CTA-074",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Ordre des organes",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydroreprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sur le flux principal de soufflage de ce schéma, après la zone de mélange, quel organe vient ensuite avant le ventilateur ?",
+  "choices": [
+    "Une batterie chaude",
+    "Une roue échangeuse",
+    "Un filtre à charbon actif",
+    "Une soupape de sécurité"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre un traitement par batterie chaude après mélange, puis le ventilateur de soufflage.",
+  "niveau": 2,
+  "tags": ["cta", "ordre_organes", "batterie_chaude", "ventilateur"]
+},
+{
+  "id": "CTA-075",
+  "matiere": "Aéraulique / CTA",
+  "categorie": "Hydraulique CTA",
+  "type": "image",
+  "imageSrc": "images/cta/schemacomplethydroreprisemelange.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans cette CTA avec mélange, le circuit relié à la batterie chaude doit notamment comporter quels éléments indispensables ?",
+  "choices": [
+    "Au minimum un circulateur, une vanne de régulation adaptée, un vase d’expansion et une sécurité type soupape côté générateur",
+    "Seulement un ventilateur de reprise et un filtre",
+    "Uniquement une sonde hygrométrique et un pressostat d’air",
+    "Uniquement une batterie froide et un détendeur"
+  ],
+  "answerIndex": 0,
+  "explanation": "La batterie chaude hydraulique doit être associée à une boucle d’eau correctement équipée : circulation, régulation, dilatation et sécurité.",
+  "niveau": 3,
+  "tags": ["cta", "hydraulique", "batterie_chaude", "circulateur", "vanne", "vase_expansion", "soupape"]
+}
+	
+	
+	
+	
+
+	
+	
+	
+	
+  ]
+}

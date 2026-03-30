@@ -1,0 +1,721 @@
+{
+  "matiere": "Hydraulique",
+  "questions": [
+    {
+      "id": "HYDRO-001",
+      "matiere": "Hydraulique",
+      "categorie": "Sécurité",
+      "type": "image",
+      "imageSrc": "images/hydraulique/soupape_securite.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "Quel est cet organe hydraulique ?",
+      "choices": [
+        "Soupape de sécurité hydraulique",
+        "Réducteur de pression",
+        "Clapet anti-retour",
+        "Purgeur automatique"
+      ],
+      "answerIndex": 0,
+      "explanation": "La soupape de sécurité protège le circuit contre une surpression."
+    },
+	
+
+	
+	{
+  "id": "HYDRO-002",
+  "matiere": "Hydraulique",
+  "categorie": "Réglage",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vannee.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est cet organe hydraulique ?",
+  "choices": [
+    "Vanne d’équilibrage",
+    "Vanne 3 voies",
+    "Clapet anti-retour",
+    "Disconnecteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "La vanne d’équilibrage sert à ajuster le débit dans une portion du réseau pour répartir correctement les débits entre les différentes branches."
+},
+{
+  "id": "HYDRO-101",
+  "matiere": "Hydraulique",
+  "categorie": "Découplage",
+  "type": "image",
+  "imageSrc": "images/hydraulique/bouteilledecouplage.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté par ce symbole ?",
+  "choices": [
+    "Bouteille de découplage",
+    "Vase d’expansion",
+    "Ballon tampon ECS",
+    "Purgeur automatique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à une bouteille de découplage hydraulique."
+},
+{
+  "id": "HYDRO-102",
+  "matiere": "Hydraulique",
+  "categorie": "Découplage",
+  "type": "image",
+  "imageSrc": "images/hydraulique/bouteilledecouplage.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet organe ?",
+  "choices": [
+    "Séparer hydrauliquement le circuit primaire et le circuit secondaire",
+    "Protéger le réseau contre les surpressions",
+    "Retenir les boues dans le retour",
+    "Mesurer la température de l’eau"
+  ],
+  "answerIndex": 0,
+  "explanation": "La bouteille de découplage permet de rendre indépendants hydrauliquement les débits du primaire et du secondaire."
+},
+
+{
+  "id": "HYDRO-103",
+  "matiere": "Hydraulique",
+  "categorie": "Production",
+  "type": "image",
+  "imageSrc": "images/hydraulique/chaudierebois.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel générateur est représenté par ce symbole ?",
+  "choices": [
+    "Chaudière bois",
+    "Chaudière gaz",
+    "Chaudière fioul",
+    "Pompe à chaleur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à une chaudière bois."
+},
+{
+  "id": "HYDRO-104",
+  "matiere": "Hydraulique",
+  "categorie": "Production",
+  "type": "image",
+  "imageSrc": "images/hydraulique/chaudierebois.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction de cet appareil dans l’installation ?",
+  "choices": [
+    "Produire de la chaleur pour le circuit hydraulique",
+    "Réduire la pression du réseau",
+    "Équilibrer les débits entre branches",
+    "Empêcher le retour d’eau"
+  ],
+  "answerIndex": 0,
+  "explanation": "Une chaudière bois est un générateur qui chauffe l’eau du circuit."
+},
+
+{
+  "id": "HYDRO-105",
+  "matiere": "Hydraulique",
+  "categorie": "Production",
+  "type": "image",
+  "imageSrc": "images/hydraulique/chaudierefuel.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel générateur est représenté par ce symbole ?",
+  "choices": [
+    "Chaudière fioul",
+    "Chaudière gaz",
+    "Chaudière bois",
+    "Échangeur à plaques"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à une chaudière fioul."
+},
+{
+  "id": "HYDRO-106",
+  "matiere": "Hydraulique",
+  "categorie": "Production",
+  "type": "image",
+  "imageSrc": "images/hydraulique/chaudierefuel.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle énergie utilise principalement cet appareil ?",
+  "choices": [
+    "Le fioul",
+    "Le gaz naturel",
+    "Le bois",
+    "L’électricité uniquement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Une chaudière fioul produit de la chaleur par combustion du fioul."
+},
+
+{
+  "id": "HYDRO-107",
+  "matiere": "Hydraulique",
+  "categorie": "Production",
+  "type": "image",
+  "imageSrc": "images/hydraulique/chaudieregaz.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel générateur est représenté par ce symbole ?",
+  "choices": [
+    "Chaudière gaz",
+    "Chaudière fioul",
+    "Chaudière bois",
+    "Ballon tampon"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à une chaudière gaz."
+},
+{
+  "id": "HYDRO-108",
+  "matiere": "Hydraulique",
+  "categorie": "Production",
+  "type": "image",
+  "imageSrc": "images/hydraulique/chaudieregaz.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle de cet organe dans l’installation ?",
+  "choices": [
+    "Chauffer l’eau du circuit",
+    "Purger automatiquement l’air",
+    "Limiter le débit dans une branche",
+    "Maintenir la pression différentielle"
+  ],
+  "answerIndex": 0,
+  "explanation": "La chaudière gaz est un générateur thermique pour le circuit hydraulique."
+},
+
+{
+  "id": "HYDRO-109",
+  "matiere": "Hydraulique",
+  "categorie": "Mesure",
+  "type": "image",
+  "imageSrc": "images/hydraulique/manometre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil de mesure est représenté ici ?",
+  "choices": [
+    "Manomètre",
+    "Thermomètre",
+    "Débitmètre",
+    "Pressostat"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole M/P correspond ici au manomètre, appareil de mesure de pression."
+},
+{
+  "id": "HYDRO-110",
+  "matiere": "Hydraulique",
+  "categorie": "Mesure",
+  "type": "image",
+  "imageSrc": "images/hydraulique/manometre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que mesure cet appareil ?",
+  "choices": [
+    "La pression",
+    "La température",
+    "Le débit",
+    "Le niveau d’eau"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le manomètre mesure la pression du fluide dans le circuit."
+},
+
+{
+  "id": "HYDRO-111",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/reducteurpression.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté par ce symbole ?",
+  "choices": [
+    "Réducteur de pression",
+    "Soupape de sécurité",
+    "Clapet anti-retour",
+    "Disconnecteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un réducteur de pression."
+},
+{
+  "id": "HYDRO-112",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/reducteurpression.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction de cet organe ?",
+  "choices": [
+    "Abaisser et stabiliser la pression en aval",
+    "Empêcher le retour d’eau uniquement",
+    "Évacuer l’air du réseau",
+    "Filtrer les impuretés"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le réducteur de pression limite la pression aval à une valeur réglée."
+},
+
+{
+  "id": "HYDRO-113",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/purgeurair.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté par ce symbole ?",
+  "choices": [
+    "Purgeur d’air automatique",
+    "Vase d’expansion",
+    "Filtre à tamis",
+    "Disconnecteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un purgeur d’air automatique."
+},
+{
+  "id": "HYDRO-114",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/purgeurair.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est son utilité dans un circuit hydraulique ?",
+  "choices": [
+    "Évacuer automatiquement l’air emprisonné",
+    "Réduire la pression du réseau",
+    "Bloquer les retours d’eau",
+    "Mesurer la température"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le purgeur élimine l’air pour éviter bruits, désamorçages et mauvais échanges."
+},
+
+{
+  "id": "HYDRO-115",
+  "matiere": "Hydraulique",
+  "categorie": "Mesure",
+  "type": "image",
+  "imageSrc": "images/hydraulique/thermometre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil de mesure est représenté ici ?",
+  "choices": [
+    "Thermomètre",
+    "Manomètre",
+    "Pressostat",
+    "Débitmètre"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole T désigne ici un thermomètre."
+},
+{
+  "id": "HYDRO-116",
+  "matiere": "Hydraulique",
+  "categorie": "Mesure",
+  "type": "image",
+  "imageSrc": "images/hydraulique/thermometre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que mesure cet appareil ?",
+  "choices": [
+    "La température du fluide",
+    "La pression du fluide",
+    "La vitesse du circulateur",
+    "La hauteur manométrique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le thermomètre sert à mesurer la température de l’eau du circuit."
+},
+
+{
+  "id": "HYDRO-117",
+  "matiere": "Hydraulique",
+  "categorie": "Accessoires",
+  "type": "image",
+  "imageSrc": "images/hydraulique/manchonantivibration.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel accessoire est représenté par ce symbole ?",
+  "choices": [
+    "Manchon anti-vibration",
+    "Disconnecteur",
+    "Vase d’expansion",
+    "Réducteur de pression"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un manchon anti-vibration ou compensateur souple."
+},
+{
+  "id": "HYDRO-118",
+  "matiere": "Hydraulique",
+  "categorie": "Accessoires",
+  "type": "image",
+  "imageSrc": "images/hydraulique/manchonantivibration.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "À quoi sert principalement cet organe ?",
+  "choices": [
+    "Limiter la transmission des vibrations",
+    "Empêcher le retour d’eau",
+    "Mesurer la pression",
+    "Mélanger deux débits"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le manchon anti-vibration protège l’installation contre les vibrations et petits mouvements."
+},
+
+{
+  "id": "HYDRO-119",
+  "matiere": "Hydraulique",
+  "categorie": "Circulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/circulateur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté par ce symbole ?",
+  "choices": [
+    "Circulateur",
+    "Soupape de sécurité",
+    "Filtre à tamis",
+    "Vanne 2 voies"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à un circulateur de chauffage."
+},
+{
+  "id": "HYDRO-120",
+  "matiere": "Hydraulique",
+  "categorie": "Circulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/circulateur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet appareil ?",
+  "choices": [
+    "Mettre l’eau en circulation dans le réseau",
+    "Réduire la pression amont",
+    "Évacuer l’air du circuit",
+    "Séparer le primaire du secondaire"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le circulateur fournit l’énergie nécessaire pour faire circuler l’eau dans l’installation."
+},
+
+{
+  "id": "HYDRO-121",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/disconnecteur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté ici ?",
+  "choices": [
+    "Disconnecteur",
+    "Clapet anti-retour",
+    "Purgeur automatique",
+    "Réducteur de pression"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un disconnecteur."
+},
+{
+  "id": "HYDRO-122",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/disconnecteur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est son rôle principal ?",
+  "choices": [
+    "Protéger le réseau d’eau potable contre les retours d’eau polluée",
+    "Maintenir la pression différentielle",
+    "Filtrer les boues du réseau",
+    "Réguler la température de départ"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le disconnecteur évite tout retour d’eau potentiellement polluée vers le réseau potable."
+},
+
+{
+  "id": "HYDRO-123",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vaseexpansion.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté par ce symbole ?",
+  "choices": [
+    "Vase d’expansion",
+    "Bouteille de découplage",
+    "Ballon tampon",
+    "Purgeur d’air"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un vase d’expansion."
+},
+{
+  "id": "HYDRO-124",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vaseexpansion.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Pourquoi installe-t-on cet organe dans un circuit fermé ?",
+  "choices": [
+    "Pour absorber la dilatation de l’eau quand elle chauffe",
+    "Pour filtrer les impuretés du retour",
+    "Pour équilibrer les débits entre radiateurs",
+    "Pour empêcher les inversions de circulation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le vase d’expansion compense l’augmentation de volume de l’eau quand sa température augmente."
+},
+
+{
+  "id": "HYDRO-125",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/soupapedifferentielle.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté ici ?",
+  "choices": [
+    "Soupape différentielle",
+    "Soupape de sécurité",
+    "Réducteur de pression",
+    "Vanne 3 voies"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à une soupape différentielle."
+},
+{
+  "id": "HYDRO-126",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/soupapedifferentielle.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal de cet organe ?",
+  "choices": [
+    "Maintenir une pression différentielle minimale en ouvrant un by-pass",
+    "Arrêter le circulateur en cas de défaut",
+    "Mesurer la température de départ",
+    "Protéger contre les retours d’eau polluée"
+  ],
+  "answerIndex": 0,
+  "explanation": "La soupape différentielle s’ouvre lorsque la différence de pression devient trop élevée."
+},
+
+{
+  "id": "HYDRO-127",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/clapetantiretour.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté par ce symbole ?",
+  "choices": [
+    "Clapet anti-retour",
+    "Vanne 2 voies",
+    "Filtre à tamis",
+    "Disconnecteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à un clapet anti-retour."
+},
+{
+  "id": "HYDRO-128",
+  "matiere": "Hydraulique",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/hydraulique/clapetantiretour.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est sa fonction ?",
+  "choices": [
+    "Autoriser l’écoulement dans un seul sens",
+    "Régler le débit dans une branche",
+    "Purger automatiquement l’air",
+    "Mesurer la pression amont"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le clapet anti-retour empêche l’inversion du sens de circulation."
+},
+
+{
+  "id": "HYDRO-129",
+  "matiere": "Hydraulique",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/hydraulique/filtretamis.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté par ce symbole ?",
+  "choices": [
+    "Filtre à tamis",
+    "Purgeur d’air",
+    "Réducteur de pression",
+    "Vase d’expansion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un filtre à tamis."
+},
+{
+  "id": "HYDRO-130",
+  "matiere": "Hydraulique",
+  "categorie": "Filtration",
+  "type": "image",
+  "imageSrc": "images/hydraulique/filtretamis.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Pourquoi installe-t-on cet organe sur un réseau hydraulique ?",
+  "choices": [
+    "Pour retenir les impuretés et protéger les équipements",
+    "Pour compenser la dilatation de l’eau",
+    "Pour équilibrer automatiquement la pression",
+    "Pour fermer le circuit à distance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le filtre à tamis retient les particules qui pourraient encrasser ou abîmer les organes."
+},
+
+{
+  "id": "HYDRO-131",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vanne3voies.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté par ce symbole ?",
+  "choices": [
+    "Vanne 3 voies",
+    "Vanne 2 voies",
+    "Clapet anti-retour",
+    "Réducteur de pression"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à une vanne 3 voies."
+},
+{
+  "id": "HYDRO-132",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vanne3voies.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "À quoi sert le plus souvent cet organe dans une installation de chauffage ?",
+  "choices": [
+    "À mélanger ou dévier les débits",
+    "À empêcher tout retour d’eau",
+    "À filtrer les boues",
+    "À mesurer la température"
+  ],
+  "answerIndex": 0,
+  "explanation": "Une vanne 3 voies peut être utilisée en mélange ou en déviation selon le montage."
+},
+
+{
+  "id": "HYDRO-133",
+  "matiere": "Hydraulique",
+  "categorie": "Réglage",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vanneequilibrage.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté ici ?",
+  "choices": [
+    "Vanne d’équilibrage",
+    "Vanne 2 voies motorisée",
+    "Soupape de sécurité",
+    "Disconnecteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à une vanne d’équilibrage."
+},
+{
+  "id": "HYDRO-134",
+  "matiere": "Hydraulique",
+  "categorie": "Réglage",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vanneequilibrage.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet organe ?",
+  "choices": [
+    "Régler et limiter le débit dans une branche",
+    "Fermer totalement le réseau en cas de défaut",
+    "Évacuer l’air automatiquement",
+    "Empêcher les retours d’eau polluée"
+  ],
+  "answerIndex": 0,
+  "explanation": "La vanne d’équilibrage sert à répartir correctement les débits dans l’installation."
+},
+
+{
+  "id": "HYDRO-135",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vanne2voie.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe hydraulique est représenté par ce symbole ?",
+  "choices": [
+    "Vanne 2 voies",
+    "Vanne 3 voies",
+    "Clapet anti-retour",
+    "Filtre à tamis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à une vanne 2 voies."
+},
+{
+  "id": "HYDRO-136",
+  "matiere": "Hydraulique",
+  "categorie": "Régulation",
+  "type": "image",
+  "imageSrc": "images/hydraulique/vanne2voie.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle principal d’une vanne 2 voies ?",
+  "choices": [
+    "Ouvrir ou fermer le passage du fluide sur une ligne",
+    "Mélanger deux débits de températures différentes",
+    "Absorber la dilatation de l’eau",
+    "Mesurer la pression différentielle"
+  ],
+  "answerIndex": 0,
+  "explanation": "La vanne 2 voies agit sur un seul passage pour autoriser ou non l’écoulement."
+}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+  ]
+}

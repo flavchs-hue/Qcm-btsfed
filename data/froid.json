@@ -1,0 +1,85 @@
+{
+  "matiere": "Froid",
+  "questions": [
+
+  
+    {
+      "id": "FROID-001",
+      "matiere": "Froid",
+      "categorie": "Sécurité",
+      "type": "image",
+      "imageSrc": "images/froid/pressostat_hp.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "Quel est ce symbole frigorifique ?",
+      "choices": [
+        "Pressostat haute pression",
+        "Pressostat basse pression",
+        "Électrovanne",
+        "Clapet anti-retour"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ce symbole correspond au pressostat haute pression."
+    },
+	
+	
+	{
+  "id": "FROID-002",
+  "matiere": "Froid",
+  "categorie": "Ligne liquide",
+  "type": "image",
+  "imageSrc": "images/froid/filtredeshydrateur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est cet organe frigorifique ?",
+  "choices": [
+    "Filtre déshydrateur",
+    "Voyant liquide",
+    "Bouteille anti-coup de liquide",
+    "Détendeur thermostatique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le filtre déshydrateur sert à retenir l’humidité, les acides et les impuretés dans le circuit frigorifique."
+},
+	
+{
+  "id": "FROID-003",
+  "matiere": "Froid",
+  "categorie": "Ligne liquide",
+  "type": "image",
+  "imageSrc": "images/froid/voyantliquide.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est cet organe frigorifique ?",
+  "choices": [
+    "Voyant liquide",
+    "Séparateur d’huile",
+    "Filtre déshydrateur",
+    "Pressostat basse pression"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le voyant liquide permet de contrôler visuellement l’état du fluide dans la ligne liquide. Certains modèles indiquent aussi la présence d’humidité."
+}	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+  ]
+}

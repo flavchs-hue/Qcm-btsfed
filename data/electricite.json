@@ -1,0 +1,1170 @@
+{
+  "matiere": "Électricité industrielle",
+  "questions": [
+    {
+      "id": "ELEC-001",
+      "matiere": "Électricité industrielle",
+      "categorie": "Commande",
+      "type": "image",
+      "imageSrc": "images/electricite/contacteur_km.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "Quel appareil électrique est représenté ici ?",
+      "choices": [
+        "Contacteur",
+        "Relais thermique",
+        "Disjoncteur",
+        "Transformateur"
+      ],
+      "answerIndex": 0,
+      "explanation": "Le contacteur est un organe de commande électromagnétique utilisé pour établir ou couper un circuit de puissance.",
+      "niveau": 1,
+      "tags": ["contacteur", "km", "commande", "electricite"]
+    },
+    {
+      "id": "ELEC-002",
+      "matiere": "Électricité industrielle",
+      "categorie": "Commande",
+      "type": "image",
+      "imageSrc": "images/electricite/contacteur_km.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "Sur un schéma industriel, quel appareil est le plus souvent repéré par KM ?",
+      "choices": [
+        "Contacteur",
+        "Relais thermique",
+        "Sectionneur",
+        "Fin de course"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dans beaucoup de schémas industriels, KM est la désignation usuelle d’un contacteur.",
+      "niveau": 1,
+      "tags": ["km", "contacteur", "schema"]
+    },
+    {
+      "id": "ELEC-003",
+      "matiere": "Électricité industrielle",
+      "categorie": "symbole",
+      "type": "image",
+      "imageSrc": "images/electricite/interrupteur.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "C'est le symbole de quoi ?",
+      "choices": [
+        "Sectionneur",
+        "Disjoncteur",
+        "Interrupteur",
+        "Contacteur"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "niveau": 1,
+      "tags": []
+    },
+    {
+      "id": "ELEC-004",
+      "matiere": "Électricité industrielle",
+      "categorie": "schéma",
+      "type": "image",
+      "imageSrc": "images/electricite/sectio.png",
+      "symbolText": null,
+      "svg": null,
+      "prompt": "C'est le symbole de ? :",
+      "choices": [
+        "Sectionneur",
+        "Disjoncteur",
+        "Interrupeur",
+        "Contacteur"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "niveau": 1,
+      "tags": []
+    },
+	{
+  "id": "ELEC-101",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil ou contact est représenté par ce symbole ?",
+  "choices": [
+    "Bouton-poussoir normalement ouvert (NO)",
+    "Bouton-poussoir normalement fermé (NF)",
+    "Fin de course normalement fermé",
+    "Contacteur de puissance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 3-4 et le contact ouvert indiquent un bouton-poussoir normalement ouvert."
+},
+{
+  "id": "ELEC-102",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction de ce contact ?",
+  "choices": [
+    "Il se ferme lorsqu'on appuie",
+    "Il s'ouvre lorsqu'on appuie",
+    "Il reste toujours fermé",
+    "Il coupe automatiquement en cas de surcharge"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un bouton-poussoir NO est ouvert au repos et se ferme pendant l'action sur le bouton."
+},
+{
+  "id": "ELEC-103",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil ou contact est représenté par ce symbole ?",
+  "choices": [
+    "Bouton-poussoir normalement fermé (NF)",
+    "Bouton-poussoir normalement ouvert (NO)",
+    "Sectionneur",
+    "Relais thermique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 1-2 et le contact fermé au repos correspondent à un bouton-poussoir normalement fermé."
+},
+{
+  "id": "ELEC-104",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction de ce contact ?",
+  "choices": [
+    "Il s'ouvre lorsqu'on appuie",
+    "Il se ferme lorsqu'on appuie",
+    "Il commande une temporisation",
+    "Il protège contre les courts-circuits"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un bouton-poussoir NF est fermé au repos et s'ouvre lorsqu'on agit dessus."
+},
+{
+  "id": "ELEC-105",
+  "matiere": "Électricité industrielle",
+  "categorie": "Capteurs",
+  "type": "image",
+  "imageSrc": "images/electricite/capteurmecaniqueNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil ou contact est représenté par ce symbole ?",
+  "choices": [
+    "Fin de course mécanique normalement ouvert (NO)",
+    "Fin de course mécanique normalement fermé (NF)",
+    "Bouton d'arrêt d'urgence",
+    "Contact auxiliaire de relais thermique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole avec action mécanique et contact ouvert correspond à un fin de course mécanique NO."
+},
+{
+  "id": "ELEC-106",
+  "matiere": "Électricité industrielle",
+  "categorie": "Capteurs",
+  "type": "image",
+  "imageSrc": "images/electricite/capteurmecaniqueNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction de ce contact lorsqu'il est actionné mécaniquement ?",
+  "choices": [
+    "Il se ferme lors de l'action mécanique",
+    "Il s'ouvre lors de l'action mécanique",
+    "Il déclenche une protection thermique",
+    "Il inverse automatiquement deux phases"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un fin de course NO est ouvert au repos et se ferme lorsqu'il est actionné."
+},
+{
+  "id": "ELEC-107",
+  "matiere": "Électricité industrielle",
+  "categorie": "Capteurs",
+  "type": "image",
+  "imageSrc": "images/electricite/capteurmecaniqueNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil ou contact est représenté par ce symbole ?",
+  "choices": [
+    "Fin de course mécanique normalement fermé (NF)",
+    "Fin de course mécanique normalement ouvert (NO)",
+    "Bouton-poussoir normalement ouvert",
+    "Disjoncteur moteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 21-22 et le symbole de contact fermé indiquent un fin de course mécanique NF."
+},
+{
+  "id": "ELEC-108",
+  "matiere": "Électricité industrielle",
+  "categorie": "Capteurs",
+  "type": "image",
+  "imageSrc": "images/electricite/capteurmecaniqueNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction de ce contact lorsqu'il est actionné mécaniquement ?",
+  "choices": [
+    "Il s'ouvre lors de l'action mécanique",
+    "Il se ferme lors de l'action mécanique",
+    "Il alimente directement la puissance",
+    "Il mesure une intensité"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un fin de course NF est fermé au repos et s'ouvre lorsqu'il est actionné mécaniquement."
+},
+
+{
+  "id": "ELEC-201",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO2.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel contact est représenté par ce symbole ?",
+  "choices": [
+    "Bouton-poussoir normalement ouvert (NO)",
+    "Bouton-poussoir normalement fermé (NF)",
+    "Fin de course normalement fermé",
+    "Contact de relais thermique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 3-4 et le contact ouvert au repos correspondent à un bouton-poussoir normalement ouvert."
+},
+{
+  "id": "ELEC-202",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO2.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que fait ce contact lorsqu'on appuie sur le bouton ?",
+  "choices": [
+    "Il se ferme pendant l'appui",
+    "Il s'ouvre pendant l'appui",
+    "Il reste fermé en permanence",
+    "Il coupe le circuit de puissance automatiquement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un bouton-poussoir NO est ouvert au repos et se ferme uniquement pendant l'action sur le bouton."
+},
+{
+  "id": "ELEC-203",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO2.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans un circuit de commande, ce type de contact est le plus souvent utilisé pour :",
+  "choices": [
+    "La marche",
+    "L'arrêt d'urgence",
+    "La protection thermique",
+    "La signalisation lumineuse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le bouton-poussoir NO est classiquement utilisé pour la fonction marche, car il envoie l'ordre seulement pendant l'appui."
+},
+
+{
+  "id": "ELEC-204",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF2.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel contact est représenté par ce symbole ?",
+  "choices": [
+    "Bouton-poussoir normalement fermé (NF)",
+    "Bouton-poussoir normalement ouvert (NO)",
+    "Fin de course normalement ouvert",
+    "Voyant lumineux"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 1-2 et le contact fermé au repos correspondent à un bouton-poussoir normalement fermé."
+},
+{
+  "id": "ELEC-205",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF2.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que fait ce contact lorsqu'on appuie sur le bouton ?",
+  "choices": [
+    "Il s'ouvre pendant l'appui",
+    "Il se ferme pendant l'appui",
+    "Il reste ouvert en permanence",
+    "Il alimente directement un moteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un bouton-poussoir NF est fermé au repos et s'ouvre lorsqu'on agit dessus."
+},
+{
+  "id": "ELEC-206",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF2.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans un circuit de commande, ce type de contact est le plus souvent associé à :",
+  "choices": [
+    "La fonction arrêt",
+    "La fonction marche",
+    "La temporisation à l'enclenchement",
+    "Le voyant présence tension"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le contact NF est souvent utilisé pour l'arrêt, car il laisse passer le courant au repos et coupe l'ordre lorsqu'on appuie."
+},
+
+{
+  "id": "ELEC-207",
+  "matiere": "Électricité industrielle",
+  "categorie": "Appareillage",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil est représenté sur cette photo ?",
+  "choices": [
+    "Bouton-poussoir vert",
+    "Voyant vert",
+    "Sectionneur rotatif",
+    "Arrêt d'urgence"
+  ],
+  "answerIndex": 0,
+  "explanation": "Il s'agit d'un bouton-poussoir vert de commande, généralement utilisé pour la marche."
+},
+{
+  "id": "ELEC-208",
+  "matiere": "Électricité industrielle",
+  "categorie": "Appareillage",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "En commande industrielle, la couleur verte d'un bouton-poussoir est le plus souvent associée à :",
+  "choices": [
+    "La marche ou la mise en route",
+    "L'arrêt d'urgence",
+    "Le défaut thermique",
+    "La présence de tension"
+  ],
+  "answerIndex": 0,
+  "explanation": "Par convention, le vert est généralement utilisé pour la marche ou la mise en service."
+},
+{
+  "id": "ELEC-209",
+  "matiere": "Électricité industrielle",
+  "categorie": "Appareillage",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNO.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sans connaître le bloc de contact monté derrière ce bouton, que peut-on affirmer avec certitude ?",
+  "choices": [
+    "C'est un organe de commande manuelle",
+    "C'est obligatoirement un contact NO",
+    "C'est obligatoirement un contact NF",
+    "C'est un voyant de signalisation"
+  ],
+  "answerIndex": 0,
+  "explanation": "La photo montre un bouton-poussoir, donc un organe de commande manuelle. En revanche, le type NO ou NF dépend du bloc de contact associé."
+},
+
+{
+  "id": "ELEC-210",
+  "matiere": "Électricité industrielle",
+  "categorie": "Appareillage",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil est représenté sur cette photo ?",
+  "choices": [
+    "Bouton-poussoir rouge",
+    "Voyant rouge",
+    "Disjoncteur moteur",
+    "Contact auxiliaire"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cette photo représente un bouton-poussoir rouge de commande."
+},
+{
+  "id": "ELEC-211",
+  "matiere": "Électricité industrielle",
+  "categorie": "Appareillage",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "En commande industrielle, la couleur rouge d'un bouton-poussoir est le plus souvent associée à :",
+  "choices": [
+    "L'arrêt",
+    "La marche",
+    "Le réarmement automatique",
+    "L'éclairage"
+  ],
+  "answerIndex": 0,
+  "explanation": "Par convention, le rouge est généralement associé à l'arrêt."
+},
+{
+  "id": "ELEC-212",
+  "matiere": "Électricité industrielle",
+  "categorie": "Appareillage",
+  "type": "image",
+  "imageSrc": "images/electricite/BoutonpoussoirNF.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans une logique de commande classique marche/arrêt, quel type de contact est souvent monté derrière un bouton rouge d'arrêt ?",
+  "choices": [
+    "Un contact normalement fermé (NF)",
+    "Un contact normalement ouvert (NO)",
+    "Un contact inverseur uniquement",
+    "Aucun contact, uniquement une lampe"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le bouton d'arrêt est souvent câblé avec un contact NF pour couper la commande lorsqu'on appuie."
+},
+
+{
+  "id": "ELEC-213",
+  "matiere": "Électricité industrielle",
+  "categorie": "Signalisation",
+  "type": "image",
+  "imageSrc": "images/electricite/voyant.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel composant est représenté par ce symbole repéré H1 ?",
+  "choices": [
+    "Un voyant lumineux",
+    "Un fusible",
+    "Un bouton-poussoir",
+    "Une bobine de contacteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage H et le symbole en cercle avec croix correspondent à un voyant lumineux."
+},
+{
+  "id": "ELEC-214",
+  "matiere": "Électricité industrielle",
+  "categorie": "Signalisation",
+  "type": "image",
+  "imageSrc": "images/electricite/voyant.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet organe dans une armoire électrique ?",
+  "choices": [
+    "Informer visuellement l'utilisateur d'un état",
+    "Couper le circuit en surcharge",
+    "Commander manuellement un contact",
+    "Mesurer l'intensité absorbée"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un voyant sert à donner une information visuelle : présence tension, marche, défaut, alarme, etc."
+},
+{
+  "id": "ELEC-215",
+  "matiere": "Électricité industrielle",
+  "categorie": "Signalisation",
+  "type": "image",
+  "imageSrc": "images/electricite/voyant.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans le repérage électrique, la lettre H désigne généralement :",
+  "choices": [
+    "Un organe de signalisation lumineuse",
+    "Un relais thermique",
+    "Un contact de puissance",
+    "Un sectionneur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dans beaucoup de schémas industriels, la lettre H est utilisée pour les voyants ou organes de signalisation lumineuse."
+},
+
+{
+  "id": "ELEC-301",
+  "matiere": "Électricité industrielle",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/electricite/arreturgencephoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareillage est représenté sur cette photo ?",
+  "choices": [
+    "Un arrêt d’urgence",
+    "Un voyant d’alarme",
+    "Un sectionneur porte-fusible",
+    "Un bouton de marche"
+  ],
+  "answerIndex": 0,
+  "explanation": "On reconnaît les boutons coup de poing rouges, typiques des arrêts d’urgence."
+},
+{
+  "id": "ELEC-302",
+  "matiere": "Électricité industrielle",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/electricite/arreturgencephoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet organe ?",
+  "choices": [
+    "Commander un démarrage progressif",
+    "Arrêter rapidement une machine en cas de danger",
+    "Signaler la présence tension",
+    "Régler une temporisation"
+  ],
+  "answerIndex": 1,
+  "explanation": "L’arrêt d’urgence sert à provoquer l’arrêt le plus rapide possible d’une situation dangereuse."
+},
+{
+  "id": "ELEC-303",
+  "matiere": "Électricité industrielle",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/electricite/arreturgencephoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans un circuit de commande, quel type de contact est le plus souvent associé à un arrêt d’urgence ?",
+  "choices": [
+    "Un contact normalement ouvert (NO)",
+    "Un contact inverseur",
+    "Un contact normalement fermé (NF)",
+    "Un contact temporisé au travail"
+  ],
+  "answerIndex": 2,
+  "explanation": "Un arrêt d’urgence est généralement câblé avec un contact NF, afin de couper la commande lorsqu’on l’actionne."
+},
+
+{
+  "id": "ELEC-304",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/boutonrotatifphoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareillage est représenté sur cette photo ?",
+  "choices": [
+    "Un commutateur rotatif / sélecteur",
+    "Un arrêt d’urgence",
+    "Un relais thermique",
+    "Un contacteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Il s’agit d’un sélecteur rotatif, utilisé pour choisir une position ou un mode de fonctionnement."
+},
+{
+  "id": "ELEC-305",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/boutonrotatifphoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "À quoi sert le plus souvent cet organe dans une armoire électrique ?",
+  "choices": [
+    "À choisir un mode de fonctionnement",
+    "À protéger contre les surintensités",
+    "À signaler un défaut lumineux",
+    "À mesurer la tension"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un commutateur rotatif sert souvent à sélectionner un mode : manuel/auto, local/distant, 0/1, etc."
+},
+{
+  "id": "ELEC-306",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/boutonrotatifphoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle différence importante existe généralement entre un sélecteur rotatif et un bouton-poussoir ?",
+  "choices": [
+    "Le sélecteur rotatif reste en position choisie",
+    "Le sélecteur rotatif est toujours lumineux",
+    "Le bouton-poussoir ne possède jamais de contacts",
+    "Le bouton-poussoir ne sert jamais à la commande"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le sélecteur rotatif est généralement maintenu dans sa position, contrairement au bouton-poussoir momentané."
+},
+
+{
+  "id": "ELEC-307",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/tempotravail.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de contact est représenté par ce symbole ?",
+  "choices": [
+    "Un contact temporisé au travail",
+    "Un contact temporisé au repos",
+    "Un contact instantané NO",
+    "Un contact de puissance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un contact temporisé au travail, c’est-à-dire temporisé lors de la mise en action."
+},
+{
+  "id": "ELEC-308",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/tempotravail.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Comment se comporte un contact temporisé au travail ?",
+  "choices": [
+    "Il change d’état immédiatement à l’alimentation puis revient après délai",
+    "Il change d’état après un délai lors de l’alimentation",
+    "Il reste toujours fermé",
+    "Il ne fonctionne qu’en puissance"
+  ],
+  "answerIndex": 1,
+  "explanation": "Un contact temporisé au travail change d’état après un délai à l’enclenchement de la temporisation."
+},
+
+{
+  "id": "ELEC-309",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/temporepos.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de contact est représenté par ce symbole ?",
+  "choices": [
+    "Un contact temporisé au repos",
+    "Un contact temporisé au travail",
+    "Un contact instantané NF",
+    "Un contact de relais thermique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole correspond à un contact temporisé au repos."
+},
+{
+  "id": "ELEC-310",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/temporepos.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Comment se comporte un contact temporisé au repos ?",
+  "choices": [
+    "Il change d’état après délai à l’alimentation",
+    "Il change d’état instantanément à l’alimentation et revient après délai à la coupure",
+    "Il ne change jamais d’état",
+    "Il se ferme uniquement en cas de surcharge"
+  ],
+  "answerIndex": 1,
+  "explanation": "Un contact temporisé au repos agit avec retard lors du retour à l’état de repos, donc généralement à la coupure."
+},
+
+{
+  "id": "ELEC-311",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/bobinetemporepos.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté par ce symbole ?",
+  "choices": [
+    "Une bobine de contacteur simple",
+    "Une bobine temporisée au repos",
+    "Un voyant",
+    "Un fusible"
+  ],
+  "answerIndex": 1,
+  "explanation": "Le symbole représente une bobine de relais temporisé au repos."
+},
+{
+  "id": "ELEC-312",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/bobinetemporepos.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel effet produit une bobine temporisée au repos sur ses contacts associés ?",
+  "choices": [
+    "Le changement d’état est retardé au retour au repos",
+    "Le changement d’état est toujours instantané",
+    "Elle commande uniquement des voyants",
+    "Elle remplace un disjoncteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Avec une temporisation au repos, le retour à l’état initial des contacts s’effectue après un délai."
+},
+
+{
+  "id": "ELEC-313",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/bobinetempotravail.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe est représenté par ce symbole ?",
+  "choices": [
+    "Une bobine temporisée au travail",
+    "Une bobine de transformateur",
+    "Une bobine de moteur",
+    "Une bobine d’électrovanne hydraulique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole représente une bobine de relais temporisé au travail."
+},
+{
+  "id": "ELEC-314",
+  "matiere": "Électricité industrielle",
+  "categorie": "Temporisation",
+  "type": "image",
+  "imageSrc": "images/electricite/bobinetempotravail.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel effet produit une bobine temporisée au travail sur ses contacts associés ?",
+  "choices": [
+    "Le changement d’état est retardé à l’alimentation",
+    "Le changement d’état est retardé uniquement en surcharge",
+    "Les contacts deviennent forcément inverseurs",
+    "Elle ne commande que des contacts de puissance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Avec une temporisation au travail, les contacts associés changent d’état après un délai lors de l’alimentation de la bobine."
+},
+{
+  "id": "ELEC-401",
+  "matiere": "Électricité industrielle",
+  "categorie": "Transformation",
+  "type": "image",
+  "imageSrc": "images/electricite/transformateurtension.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareil est représenté par ce symbole ?",
+  "choices": [
+    "Transformateur",
+    "Contacteur",
+    "Relais thermique",
+    "Disjoncteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ce symbole représente un transformateur avec deux enroulements magnétiquement couplés."
+},
+{
+  "id": "ELEC-402",
+  "matiere": "Électricité industrielle",
+  "categorie": "Transformation",
+  "type": "image",
+  "imageSrc": "images/electricite/transformateurtension.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet appareil ?",
+  "choices": [
+    "Modifier un niveau de tension par induction",
+    "Couper un circuit en surcharge",
+    "Commander manuellement un contact",
+    "Temporiser un ordre électrique"
+  ],
+  "answerIndex": 0,
+  "explanation": "Un transformateur permet d'abaisser ou d'élever une tension alternative par induction électromagnétique."
+},
+
+{
+  "id": "ELEC-403",
+  "matiere": "Électricité industrielle",
+  "categorie": "Réglage",
+  "type": "image",
+  "imageSrc": "images/electricite/potentiometre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel composant est représenté par ce symbole ?",
+  "choices": [
+    "Potentiomètre",
+    "Condensateur",
+    "Fusible",
+    "Bobine"
+  ],
+  "answerIndex": 0,
+  "explanation": "La flèche sur la résistance indique un réglage variable : c'est le symbole d'un potentiomètre."
+},
+{
+  "id": "ELEC-404",
+  "matiere": "Électricité industrielle",
+  "categorie": "Réglage",
+  "type": "image",
+  "imageSrc": "images/electricite/potentiometre.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "À quoi sert le plus souvent ce composant ?",
+  "choices": [
+    "À faire varier une résistance ou un signal de commande",
+    "À protéger contre les courts-circuits",
+    "À commander la puissance d'un moteur directement",
+    "À indiquer une présence tension"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le potentiomètre sert à ajuster une valeur électrique, par exemple une consigne ou une tension de commande."
+},
+
+{
+  "id": "ELEC-405",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/contacteurphoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareillage est représenté sur cette photo ?",
+  "choices": [
+    "Contacteur",
+    "Relais thermique",
+    "Interrupteur différentiel",
+    "Transformateur"
+  ],
+  "answerIndex": 0,
+  "explanation": "La photo montre des contacteurs, utilisés pour commander un circuit de puissance."
+},
+{
+  "id": "ELEC-406",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/contacteurphoto.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale d'un contacteur ?",
+  "choices": [
+    "Établir ou couper un circuit de puissance à distance",
+    "Mesurer l'intensité absorbée",
+    "Éclairer une signalisation",
+    "Régler une temporisation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le contacteur est un organe de commande électromagnétique permettant de commuter la puissance."
+},
+
+{
+  "id": "ELEC-407",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/contacteur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Que représente ce schéma ?",
+  "choices": [
+    "Un contacteur tripolaire avec sa bobine",
+    "Un relais thermique avec temporisation",
+    "Un transformateur triphasé",
+    "Un sectionneur porte-fusible"
+  ],
+  "answerIndex": 0,
+  "explanation": "On reconnaît la bobine A1-A2 et les trois contacts principaux 1-2, 3-4 et 5-6 d'un contacteur tripolaire."
+},
+{
+  "id": "ELEC-408",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/contacteur.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "À quoi correspondent les bornes A1 et A2 ?",
+  "choices": [
+    "Aux bornes de la bobine",
+    "Aux contacts auxiliaires NO",
+    "Aux bornes de puissance",
+    "Aux bornes du relais thermique"
+  ],
+  "answerIndex": 0,
+  "explanation": "A1 et A2 désignent classiquement les bornes d'alimentation de la bobine du contacteur."
+},
+
+{
+  "id": "ELEC-409",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/contacterelaithermiqueno.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel contact est représenté ici ?",
+  "choices": [
+    "Contact NO de relais thermique",
+    "Contact NF de relais thermique",
+    "Contact NO de bouton-poussoir",
+    "Contact auxiliaire de contacteur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 97-98 correspond généralement au contact normalement ouvert d'un relais thermique."
+},
+{
+  "id": "ELEC-410",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/contacterelaithermiqueno.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est l'utilité la plus courante de ce contact 97-98 ?",
+  "choices": [
+    "Signaler un déclenchement thermique",
+    "Commander directement la puissance moteur",
+    "Créer une temporisation au travail",
+    "Fermer un circuit d'arrêt d'urgence"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le contact 97-98, normalement ouvert, se ferme en cas de déclenchement pour signaler un défaut thermique."
+},
+
+{
+  "id": "ELEC-411",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/contacterelaithermiquenc.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel contact est représenté ici ?",
+  "choices": [
+    "Contact NF de relais thermique",
+    "Contact NO de relais thermique",
+    "Contact de fin de course NO",
+    "Contact de sectionneur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 95-96 correspond classiquement au contact normalement fermé du relais thermique."
+},
+{
+  "id": "ELEC-412",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/contacterelaithermiquenc.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel est le rôle le plus fréquent du contact 95-96 dans une commande moteur ?",
+  "choices": [
+    "Couper la commande en cas de surcharge",
+    "Allumer un voyant de marche",
+    "Commander la bobine du transformateur",
+    "Maintenir un sélecteur en position"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le contact 95-96 est inséré dans la commande pour s'ouvrir lors d'un déclenchement thermique."
+},
+
+{
+  "id": "ELEC-413",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/boutonrotatifno.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe de commande est représenté par ce symbole ?",
+  "choices": [
+    "Commutateur / sélecteur rotatif",
+    "Bouton-poussoir lumineux",
+    "Arrêt d'urgence",
+    "Relais temporisé"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le symbole correspond à un sélecteur rotatif avec plusieurs positions de commutation."
+},
+{
+  "id": "ELEC-414",
+  "matiere": "Électricité industrielle",
+  "categorie": "Commande",
+  "type": "image",
+  "imageSrc": "images/electricite/boutonrotatifno.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Dans ce type de schéma, un sélecteur rotatif sert le plus souvent à :",
+  "choices": [
+    "Choisir une position ou un mode de fonctionnement",
+    "Déclencher une protection magnétique",
+    "Mesurer une tension",
+    "Créer une alarme sonore"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le sélecteur rotatif permet généralement de passer d'une position à une autre : 0/1, manuel/auto, I/II, etc."
+},
+
+{
+  "id": "ELEC-415",
+  "matiere": "Électricité industrielle",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/electricite/arretdurgence.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel organe de commande est représenté par ces symboles ?",
+  "choices": [
+    "Arrêt d'urgence",
+    "Bouton de marche",
+    "Sélecteur à clé",
+    "Voyant défaut"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ces symboles correspondent à un arrêt d'urgence et à ses contacts associés."
+},
+{
+  "id": "ELEC-416",
+  "matiere": "Électricité industrielle",
+  "categorie": "Sécurité",
+  "type": "image",
+  "imageSrc": "images/electricite/arretdurgence.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel type de contact est le plus souvent utilisé pour la fonction d'arrêt d'urgence ?",
+  "choices": [
+    "Contact normalement fermé (NF)",
+    "Contact normalement ouvert (NO)",
+    "Contact temporisé au travail",
+    "Contact auxiliaire 13-14"
+  ],
+  "answerIndex": 0,
+  "explanation": "L'arrêt d'urgence est généralement câblé avec un contact NF pour interrompre la commande dès son actionnement."
+},
+
+{
+  "id": "ELEC-417",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/sectioneurportefusibletetripolairepluscontact.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareillage est représenté par ce symbole ?",
+  "choices": [
+    "Sectionneur porte-fusibles tripolaire avec contact auxiliaire",
+    "Contacteur tripolaire avec relais thermique",
+    "Disjoncteur différentiel tétrapolaire",
+    "Transformateur triphasé"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre trois pôles fusiblés et un contact auxiliaire repéré 13-14."
+},
+{
+  "id": "ELEC-418",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/sectioneurportefusibletetripolairepluscontact.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "À quoi correspond le repérage 13-14 sur ce schéma ?",
+  "choices": [
+    "À un contact auxiliaire normalement ouvert",
+    "À un fusible de neutre",
+    "À la bobine de commande",
+    "À un contact thermique NF"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le repérage 13-14 est généralement utilisé pour un contact auxiliaire NO."
+},
+
+{
+  "id": "ELEC-419",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/portefusiblebipolaire.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareillage est représenté par ce symbole ?",
+  "choices": [
+    "Porte-fusible bipolaire avec barrette de neutre",
+    "Disjoncteur bipolaire",
+    "Contacteur monophasé",
+    "Sectionneur triphasé"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre un appareil bipolaire avec fusible sur la phase et barrette de neutre."
+},
+{
+  "id": "ELEC-420",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/portefusiblebipolaire.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Sur ce schéma, quel conducteur est protégé par le fusible ?",
+  "choices": [
+    "La phase",
+    "Le neutre",
+    "La terre",
+    "Les deux conducteurs à la fois"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le fusible est placé sur la phase, tandis que le neutre est simplement coupé par la barrette de neutre."
+},
+
+{
+  "id": "ELEC-421",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/portefusibleunipolaire.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quel appareillage est représenté par ce symbole ?",
+  "choices": [
+    "Porte-fusible unipolaire",
+    "Interrupteur différentiel",
+    "Bouton-poussoir NF",
+    "Bobine temporisée"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le schéma montre un seul pôle protégé par un fusible : c'est un porte-fusible unipolaire."
+},
+{
+  "id": "ELEC-422",
+  "matiere": "Électricité industrielle",
+  "categorie": "Protection",
+  "type": "image",
+  "imageSrc": "images/electricite/portefusibleunipolaire.png",
+  "symbolText": null,
+  "svg": null,
+  "prompt": "Quelle est la fonction principale de cet organe ?",
+  "choices": [
+    "Protéger un conducteur contre les surintensités par fusible",
+    "Commander un moteur triphasé",
+    "Créer une temporisation au repos",
+    "Signaler un défaut visuellement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Le porte-fusible unipolaire sert à protéger un conducteur par l'intermédiaire d'un fusible."
+}
+
+
+  ]
+}
