@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Quiz Symboles BTS FED</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #132033;
+      --muted: #64748b;
+      --line: #dbe4ee;
+      --primary: #1d4ed8;
+      --primary-soft: #e8f0ff;
+      --good: #0f9f5f;
+      --good-soft: #e8fff3;
+      --bad: #dc2626;
+      --bad-soft: #fff0f0;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    body.quiz-active,
+    body.result-active {
+      overflow: auto;
+    }
+
+    .app {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px 14px 28px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    #screen-quiz,
+    #screen-result {
+      min-height: calc(100dvh - 32px);
+      margin-bottom: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    h1, h2, h3, p { margin: 0; }
+
+    .title {
+      font-size: 1.65rem;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.45;
+    }
+
+    .pill-row, .choice-list, .summary-grid, .action-row {
+      display: grid;
+      gap: 10px;
+    }
+
+    .pill-row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 12px;
+    }
+
+    .pill, .btn, .choice {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--text);
+      border-radius: 16px;
+      padding: 13px 14px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      text-align: center;
+    }
+
+    .pill.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .btn.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    .btn.secondary {
+      background: #fff;
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: default;
+    }
+
+    .section-title {
+      font-size: 1rem;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .stat {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      background: #fff;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .stat-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+    }
+
+    .progress-wrap {
+      margin-bottom: 14px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .progress {
+      height: 10px;
+      background: #edf2f7;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #2563eb, #3b82f6);
+      transition: width 0.25s ease;
+    }
+
+    .symbol-box {
+      border: 2px dashed var(--line);
+      border-radius: 18px;
+      padding: 18px 14px;
+      text-align: center;
+      background: #fbfdff;
+      margin-bottom: 14px;
+    }
+
+    .symbol-label {
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .symbol-preview {
+      min-height: 124px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .symbol-text {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+    }
+
+    .symbol-image {
+      max-width: 100%;
+      max-height: 130px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .tag-row {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: white;
+    }
+
+    .prompt {
+      font-size: 1.05rem;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+
+    .choice-list { margin-top: 10px; }
+
+    .choice {
+      text-align: left;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+
+    .choice.good {
+      border-color: var(--good);
+      background: var(--good-soft);
+      color: #0a5c39;
+    }
+
+    .choice.bad {
+      border-color: var(--bad);
+      background: var(--bad-soft);
+      color: #8f1d1d;
+    }
+
+    .explanation {
+      border: 1px solid var(--line);
+      background: #fafcff;
+      border-radius: 16px;
+      padding: 14px;
+      margin-top: 12px;
+    }
+
+    .explanation h3 {
+      font-size: 0.98rem;
+      margin-bottom: 8px;
+    }
+
+    .explanation p {
+      color: var(--muted);
+      line-height: 1.45;
+      font-size: 0.95rem;
+    }
+
+    .action-row {
+      grid-template-columns: 1fr 1fr;
+      margin-top: auto;
+      padding-top: 14px;
+    }
+
+    .summary-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 14px;
+    }
+
+    .summary-box {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      text-align: center;
+      background: white;
+    }
+
+    .summary-box .top {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .summary-box .big {
+      font-size: 1.45rem;
+      font-weight: 900;
+    }
+
+    .mini-note {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.45;
+      margin-top: 10px;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 4px 4px 10px;
+    }
+
+    .hidden { display: none !important; }
+
+    .status-box {
+      border-radius: 16px;
+      padding: 14px;
+      margin-top: 14px;
+      font-size: 0.94rem;
+      line-height: 1.45;
+    }
+
+    .status-box.info {
+      background: #f1f5ff;
+      border: 1px solid #cfe0ff;
+      color: #20418a;
+    }
+
+    .status-box.error {
+      background: #fff3f3;
+      border: 1px solid #ffd6d6;
+      color: #8f1d1d;
+    }
+
+    @media (min-width: 700px) {
+      .pill-row {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .stats {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <section id="screen-home" class="card">
+      <h1 class="title">Quiz Symboles BTS FED</h1>
+      <p class="sub">Le quiz lit maintenant les questions depuis plusieurs fichiers JSON via <strong>data/index.json</strong>. Tu peux donc organiser ta base par matière sans toucher au moteur principal.</p>
+
+      <div class="stats">
+        <div class="stat"><div class="stat-label">Questions</div><div class="stat-value" id="stat-total">0</div></div>
+        <div class="stat"><div class="stat-label">Froid</div><div class="stat-value" id="stat-froid">0</div></div>
+        <div class="stat"><div class="stat-label">Hydraulique</div><div class="stat-value" id="stat-hydraulique">0</div></div>
+        <div class="stat"><div class="stat-label">CTA</div><div class="stat-value" id="stat-cta">0</div></div>
+        <div class="stat"><div class="stat-label">Électricité</div><div class="stat-value" id="stat-elec">0</div></div>
+      </div>
+
+      <div id="load-status" class="status-box info">Chargement des fichiers de données...</div>
+    </section>
+
+    <section id="screen-config" class="card">
+      <div class="section-title">1. Choix de la matière</div>
+      <div class="pill-row" id="matiere-row"></div>
+
+      <div class="section-title" style="margin-top:16px;">2. Taille de la série</div>
+      <div class="pill-row" id="size-row"></div>
+
+      <p class="mini-note">Structure attendue : un dossier <strong>data/</strong> avec <strong>index.json</strong> et les fichiers matière, plus les images dans le dossier <strong>images/</strong>.</p>
+
+      <div class="action-row" style="margin-top:16px; grid-template-columns: 1fr;">
+        <button id="start-btn" class="btn primary" disabled>Démarrer la session</button>
+      </div>
+    </section>
+
+    <section id="screen-quiz" class="card hidden">
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-text">Question 1 / 10</span>
+          <span id="score-text">Score : 0</span>
+        </div>
+        <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+      </div>
+
+      <div class="symbol-box">
+        <div class="symbol-label">Aperçu du symbole</div>
+        <div id="symbol-preview" class="symbol-preview"></div>
+        <div class="tag-row">
+          <span id="tag-matiere" class="tag"></span>
+          <span id="tag-categorie" class="tag"></span>
+        </div>
+        <p id="prompt" class="prompt"></p>
+      </div>
+
+      <div id="choices" class="choice-list"></div>
+
+      <div id="explanation" class="explanation hidden">
+        <h3>Correction</h3>
+        <p id="answer-line"></p>
+        <p id="explanation-text" style="margin-top:8px;"></p>
+      </div>
+
+      <div class="action-row">
+        <button id="quit-btn" class="btn secondary">Quitter</button>
+        <button id="next-btn" class="btn primary" disabled>Question suivante</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="card hidden">
+      <h2 class="title" style="font-size:1.4rem;">Session terminée</h2>
+      <p class="sub">Tu peux relancer une série tout de suite avec un nouveau tirage aléatoire.</p>
+
+      <div class="summary-grid">
+        <div class="summary-box"><div class="top">Réussite</div><div id="final-percent" class="big">0%</div></div>
+        <div class="summary-box"><div class="top">Bonnes réponses</div><div id="final-score" class="big">0</div></div>
+        <div class="summary-box"><div class="top">À retravailler</div><div id="final-wrong" class="big">0</div></div>
+      </div>
+
+      <p class="mini-note">Le moteur ne contient plus les questions en dur. Tu peux désormais enrichir les fichiers JSON de <strong>data/</strong> avec tes propres images et catégories.</p>
+
+      <div class="action-row">
+        <button id="restart-config-btn" class="btn secondary">Reconfigurer</button>
+        <button id="restart-btn" class="btn primary">Relancer une série</button>
+      </div>
+    </section>
+
+    <p class="footer-note">Version index.html connectée à plusieurs fichiers JSON via data/index.json</p>
+  </div>
+
+  <script>
+    const sizeOptions = [10, 20, 30];
+
+    let questionBank = [];
+    let matieres = ["Tout mélanger"];
+
+    let selectedMatiere = "Tout mélanger";
+    let selectedSize = 10;
+    let quiz = [];
+    let index = 0;
+    let score = 0;
+    let selectedChoice = null;
+    let correctionShown = false;
+    let wrongCount = 0;
+
+    const screenHome = document.getElementById("screen-home");
+    const screenConfig = document.getElementById("screen-config");
+    const screenQuiz = document.getElementById("screen-quiz");
+    const screenResult = document.getElementById("screen-result");
+
+    const matiereRow = document.getElementById("matiere-row");
+    const sizeRow = document.getElementById("size-row");
+    const startBtn = document.getElementById("start-btn");
+    const loadStatus = document.getElementById("load-status");
+
+    const statTotal = document.getElementById("stat-total");
+    const statFroid = document.getElementById("stat-froid");
+    const statHydraulique = document.getElementById("stat-hydraulique");
+    const statCta = document.getElementById("stat-cta");
+    const statElec = document.getElementById("stat-elec");
+
+    const progressText = document.getElementById("progress-text");
+    const scoreText = document.getElementById("score-text");
+    const progressBar = document.getElementById("progress-bar");
+    const symbolPreview = document.getElementById("symbol-preview");
+    const tagMatiere = document.getElementById("tag-matiere");
+    const tagCategorie = document.getElementById("tag-categorie");
+    const promptEl = document.getElementById("prompt");
+    const choicesEl = document.getElementById("choices");
+    const explanationEl = document.getElementById("explanation");
+    const answerLine = document.getElementById("answer-line");
+    const explanationText = document.getElementById("explanation-text");
+    const quitBtn = document.getElementById("quit-btn");
+    const nextBtn = document.getElementById("next-btn");
+
+    const finalPercent = document.getElementById("final-percent");
+    const finalScore = document.getElementById("final-score");
+    const finalWrong = document.getElementById("final-wrong");
+    const restartBtn = document.getElementById("restart-btn");
+    const restartConfigBtn = document.getElementById("restart-config-btn");
+
+    function shuffle(array) {
+      const arr = [...array];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function normalizeQuestion(question, i) {
+      return {
+        id: question.id ?? `Q-${i + 1}`,
+        matiere: question.matiere ?? "Non classé",
+        categorie: question.categorie ?? "Général",
+        type: question.type ?? "text",
+        imageSrc: question.imageSrc ?? null,
+        symbolText: question.symbolText ?? null,
+        svg: question.svg ?? null,
+        prompt: question.prompt ?? "Question sans intitulé",
+        choices: Array.isArray(question.choices) ? question.choices : [],
+        answerIndex: typeof question.answerIndex === "number" ? question.answerIndex : 0,
+        explanation: question.explanation ?? ""
+      };
+    }
+
+    function renderStats() {
+      statTotal.textContent = questionBank.length;
+      statFroid.textContent = questionBank.filter(q => q.matiere === "Froid").length;
+      statHydraulique.textContent = questionBank.filter(q => q.matiere === "Hydraulique").length;
+      statCta.textContent = questionBank.filter(q => q.matiere === "Aéraulique / CTA").length;
+      statElec.textContent = questionBank.filter(q => q.matiere === "Électricité industrielle").length;
+    }
+
+    function renderSelectors() {
+      matiereRow.innerHTML = "";
+      matieres.forEach(matiere => {
+        const btn = document.createElement("button");
+        btn.className = "pill" + (matiere === selectedMatiere ? " active" : "");
+        btn.textContent = matiere;
+        btn.addEventListener("click", () => {
+          selectedMatiere = matiere;
+          renderSelectors();
+        });
+        matiereRow.appendChild(btn);
+      });
+
+      sizeRow.innerHTML = "";
+      sizeOptions.forEach(size => {
+        const btn = document.createElement("button");
+        btn.className = "pill" + (size === selectedSize ? " active" : "");
+        btn.textContent = size + " questions";
+        btn.addEventListener("click", () => {
+          selectedSize = size;
+          renderSelectors();
+        });
+        sizeRow.appendChild(btn);
+      });
+    }
+
+    function buildQuiz() {
+      const pool = selectedMatiere === "Tout mélanger"
+        ? questionBank
+        : questionBank.filter(q => q.matiere === selectedMatiere);
+
+      quiz = shuffle(pool).slice(0, Math.min(selectedSize, pool.length));
+      index = 0;
+      score = 0;
+      selectedChoice = null;
+      correctionShown = false;
+      wrongCount = 0;
+    }
+
+    function showScreen(name) {
+      screenHome.classList.remove("hidden");
+      screenConfig.classList.remove("hidden");
+      screenQuiz.classList.add("hidden");
+      screenResult.classList.add("hidden");
+      document.body.classList.remove("quiz-active", "result-active");
+
+      if (name === "quiz") {
+        screenHome.classList.add("hidden");
+        screenConfig.classList.add("hidden");
+        screenQuiz.classList.remove("hidden");
+        document.body.classList.add("quiz-active");
+      }
+
+      if (name === "result") {
+        screenHome.classList.add("hidden");
+        screenConfig.classList.add("hidden");
+        screenResult.classList.remove("hidden");
+        document.body.classList.add("result-active");
+      }
+
+      window.scrollTo(0, 0);
+    }
+
+    function renderCurrentQuestion() {
+      const q = quiz[index];
+      if (!q) return;
+
+      progressText.textContent = `Question ${index + 1} / ${quiz.length}`;
+      scoreText.textContent = `Score : ${score}`;
+      progressBar.style.width = `${(index / quiz.length) * 100}%`;
+
+      tagMatiere.textContent = q.matiere;
+      tagCategorie.textContent = q.categorie;
+      promptEl.textContent = q.prompt;
+
+      if (q.type === "svg" && q.svg) {
+        symbolPreview.innerHTML = q.svg;
+      } else if (q.type === "image" && q.imageSrc) {
+        symbolPreview.innerHTML = `<img src="${q.imageSrc}" alt="Symbole" class="symbol-image">`;
+      } else {
+        symbolPreview.innerHTML = `<div class="symbol-text">${q.symbolText ?? "?"}</div>`;
+      }
+
+      choicesEl.innerHTML = "";
+      const renderedChoices = q.choices.map((choice, idx) => ({ choice, idx }));
+      shuffle(renderedChoices).forEach(item => {
+        const btn = document.createElement("button");
+        btn.className = "choice";
+        btn.textContent = item.choice;
+        btn.dataset.index = String(item.idx);
+        btn.addEventListener("click", () => validateAnswer(item.idx));
+        choicesEl.appendChild(btn);
+      });
+
+      selectedChoice = null;
+      correctionShown = false;
+      explanationEl.classList.add("hidden");
+      nextBtn.disabled = true;
+      nextBtn.textContent = index + 1 >= quiz.length ? "Voir le résultat" : "Question suivante";
+    }
+
+    function validateAnswer(selectedIndex) {
+      if (correctionShown) return;
+
+      const q = quiz[index];
+      selectedChoice = selectedIndex;
+      correctionShown = true;
+
+      Array.from(choicesEl.children).forEach(btn => {
+        const btnIndex = Number(btn.dataset.index);
+        if (btnIndex === q.answerIndex) btn.classList.add("good");
+        if (btnIndex === selectedChoice && selectedChoice !== q.answerIndex) btn.classList.add("bad");
+        btn.disabled = true;
+      });
+
+      if (selectedIndex === q.answerIndex) {
+        score += 1;
+      } else {
+        wrongCount += 1;
+      }
+
+      scoreText.textContent = `Score : ${score}`;
+      answerLine.innerHTML = `Bonne réponse : <strong>${q.choices[q.answerIndex] ?? "Non définie"}</strong>`;
+      explanationText.textContent = q.explanation || "Pas encore d'explication pour cette question.";
+      explanationEl.classList.remove("hidden");
+      nextBtn.disabled = false;
+    }
+
+    function nextQuestion() {
+      if (index + 1 >= quiz.length) {
+        renderResults();
+        showScreen("result");
+        return;
+      }
+      index += 1;
+      renderCurrentQuestion();
+    }
+
+    function renderResults() {
+      const percent = quiz.length ? Math.round((score / quiz.length) * 100) : 0;
+      finalPercent.textContent = percent + "%";
+      finalScore.textContent = `${score} / ${quiz.length}`;
+      finalWrong.textContent = wrongCount;
+      progressBar.style.width = "100%";
+    }
+
+    function restartWithSameConfig() {
+      buildQuiz();
+      renderCurrentQuestion();
+      showScreen("quiz");
+      window.scrollTo(0, 0);
+    }
+
+    function backToConfig() {
+      showScreen("none");
+      window.scrollTo(0, 0);
+    }
+
+    function showLoadError(message) {
+      loadStatus.className = "status-box error";
+      loadStatus.textContent = message;
+      startBtn.disabled = true;
+    }
+
+    async function loadQuestions() {
+      try {
+        console.log("loadQuestions démarré");
+
+        const manifestResponse = await fetch("data/index.json?v=" + Date.now(), { cache: "no-store" });
+        if (!manifestResponse.ok) {
+          throw new Error(`Impossible de charger data/index.json (${manifestResponse.status})`);
+        }
+
+        const manifest = await manifestResponse.json();
+        console.log("manifest =", manifest);
+
+        if (!manifest.files || !Array.isArray(manifest.files) || manifest.files.length === 0) {
+          throw new Error("data/index.json ne contient pas de liste de fichiers.");
+        }
+
+        const loadedFiles = [];
+
+        for (const filePath of manifest.files) {
+          try {
+            console.log("Chargement de", filePath);
+
+            const response = await fetch(filePath + "?v=" + Date.now(), { cache: "no-store" });
+            if (!response.ok) {
+              throw new Error(`Impossible de charger ${filePath} (${response.status})`);
+            }
+
+            const text = await response.text();
+            console.log("Contenu brut de", filePath, text);
+
+            const json = JSON.parse(text);
+            loadedFiles.push(json);
+
+            console.log("OK :", filePath);
+          } catch (fileError) {
+            throw new Error(`Erreur dans ${filePath} : ${fileError.message}`);
+          }
+        }
+
+        const mergedQuestions = loadedFiles.flatMap(fileData => {
+          if (Array.isArray(fileData)) return fileData;
+          if (Array.isArray(fileData.questions)) return fileData.questions;
+          return [];
+        });
+
+        console.log("mergedQuestions =", mergedQuestions);
+
+        if (mergedQuestions.length === 0) {
+          throw new Error("Aucune question trouvée dans les fichiers de données.");
+        }
+
+        questionBank = mergedQuestions
+          .map(normalizeQuestion)
+          .filter(q => q.choices.length === 4);
+
+        console.log("questionBank =", questionBank);
+
+        if (questionBank.length === 0) {
+          throw new Error("Aucune question valide trouvée.");
+        }
+
+        const fromQuestions = [...new Set(questionBank.map(q => q.matiere))];
+        matieres = ["Tout mélanger", ...fromQuestions];
+
+        renderStats();
+        renderSelectors();
+        startBtn.disabled = false;
+
+        loadStatus.className = "status-box info";
+        loadStatus.textContent = `${questionBank.length} question(s) chargée(s) depuis ${manifest.files.length} fichier(s).`;
+      } catch (error) {
+        console.error("ERREUR loadQuestions :", error);
+        loadStatus.className = "status-box error";
+        loadStatus.textContent = "Erreur réelle : " + error.message;
+      }
+    }
+
+    startBtn.addEventListener("click", () => {
+      buildQuiz();
+      renderCurrentQuestion();
+      showScreen("quiz");
+      window.scrollTo(0, 0);
+    });
+
+    nextBtn.addEventListener("click", nextQuestion);
+    quitBtn.addEventListener("click", backToConfig);
+    restartBtn.addEventListener("click", restartWithSameConfig);
+    restartConfigBtn.addEventListener("click", backToConfig);
+
+    renderSelectors();
+    loadQuestions();
+  </script>
+</body>
+</html>

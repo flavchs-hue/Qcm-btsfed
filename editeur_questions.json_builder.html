@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Éditeur de questions - Quiz Symboles BTS FED</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #132033;
+      --muted: #64748b;
+      --line: #dbe4ee;
+      --primary: #1d4ed8;
+      --primary-soft: #e8f0ff;
+      --danger: #dc2626;
+      --danger-soft: #fff1f1;
+      --good: #0f9f5f;
+      --good-soft: #e8fff3;
+      --warning: #b45309;
+      --warning-soft: #fff7ed;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .app {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr .9fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.8rem;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .status {
+      margin-top: 12px;
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: .95rem;
+      line-height: 1.4;
+      border: 1px solid var(--line);
+      background: #f8fbff;
+      color: #1e3a8a;
+    }
+
+    .status.good { background: var(--good-soft); border-color: #b7f0d0; color: #11633d; }
+    .status.bad { background: var(--danger-soft); border-color: #ffd2d2; color: #8b1e1e; }
+    .status.warn { background: var(--warning-soft); border-color: #f6d0ab; color: #9a4d00; }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .toolbar .spacer { flex: 1; }
+
+    .btn, .file-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--text);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-weight: 700;
+      font-size: .95rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn.primary, .file-label.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    .btn.danger {
+      background: white;
+      color: var(--danger);
+      border-color: #f3c7c7;
+    }
+
+    .btn.ghost {
+      background: #fff;
+    }
+
+    input[type="file"] { display: none; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
+      gap: 14px;
+      align-items: start;
+    }
+
+    .section-title {
+      margin: 0 0 12px 0;
+      font-size: 1.1rem;
+    }
+
+    .section-sub {
+      margin: -4px 0 14px 0;
+      color: var(--muted);
+      font-size: .95rem;
+      line-height: 1.45;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    input[type="text"], input[type="number"], select, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 13px;
+      font: inherit;
+      background: white;
+      color: var(--text);
+    }
+
+    textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .mini {
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.35;
+    }
+
+    .preview-box {
+      display: grid;
+      gap: 10px;
+      border: 1px dashed var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      background: #fbfdff;
+    }
+
+    .image-preview {
+      min-height: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      background: white;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    .image-preview img {
+      max-width: 100%;
+      max-height: 210px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .image-preview .empty {
+      color: var(--muted);
+      padding: 16px;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 10px;
+      font-size: .8rem;
+      font-weight: 700;
+    }
+
+    .question-list {
+      display: grid;
+      gap: 10px;
+      max-height: 70vh;
+      overflow: auto;
+      padding-right: 4px;
+    }
+
+    .question-card {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: white;
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .question-card h3 {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+
+    .question-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      padding: 5px 9px;
+      font-size: .77rem;
+      color: var(--muted);
+      background: #fff;
+      font-weight: 700;
+    }
+
+    .question-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .question-actions button {
+      flex: 1;
+      min-width: 110px;
+    }
+
+    .counter-box {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .counter {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      background: white;
+    }
+
+    .counter .top {
+      font-size: .8rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .counter .big {
+      font-size: 1.35rem;
+      font-weight: 900;
+    }
+
+    .muted-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #f9fbfd;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      line-height: 1.45;
+      font-size: .93rem;
+    }
+
+    @media (max-width: 1080px) {
+      .hero, .layout { grid-template-columns: 1fr; }
+      .question-list { max-height: none; }
+    }
+
+    @media (max-width: 760px) {
+      .grid.two, .grid.three, .grid.four, .counter-box {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="hero">
+      <section class="card">
+        <h1>Éditeur de questions — Quiz Symboles BTS FED</h1>
+        <p>
+          Cette page sert à construire et maintenir <strong>questions.json</strong> sur PC.
+          Tu peux charger un fichier existant, modifier une question, en ajouter une nouvelle, prévisualiser une image,
+          puis réexporter un JSON propre pour ton quiz mobile.
+        </p>
+        <div id="status" class="status warn">
+          Commence par créer une nouvelle base ou charger un <strong>questions.json</strong> existant.
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="toolbar">
+          <button id="new-base-btn" class="btn primary">Nouvelle base</button>
+          <label class="file-label" for="json-file-input">Charger questions.json</label>
+          <input id="json-file-input" type="file" accept=".json,application/json" />
+          <button id="export-json-btn" class="btn">Exporter questions.json</button>
+        </div>
+        <div class="muted-box">
+          Cette V1 ne déplace pas physiquement les images dans ton dossier projet. Elle te permet de :
+          <strong>prévisualiser l’image</strong>, remplir les champs, et générer le bon <strong>imageSrc</strong>.
+          Tu copies ensuite l’image toi-même dans <strong>images/...</strong>.
+        </div>
+      </section>
+    </div>
+
+    <div class="layout">
+      <section class="card">
+        <h2 class="section-title">Formulaire de question</h2>
+        <p class="section-sub">Tu peux créer ou modifier une entrée JSON sans écrire à la main.</p>
+
+        <div class="grid two">
+          <div class="field">
+            <label for="meta-title">Titre de la base</label>
+            <input id="meta-title" type="text" placeholder="Quiz Symboles BTS FED" />
+          </div>
+          <div class="field">
+            <label for="meta-version">Version</label>
+            <input id="meta-version" type="text" placeholder="1.0" />
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:12px;">
+          <label for="meta-description">Description</label>
+          <textarea id="meta-description" placeholder="Description de la base de questions..."></textarea>
+        </div>
+
+        <div class="grid three" style="margin-top:16px;">
+          <div class="field">
+            <label for="question-id">ID</label>
+            <input id="question-id" type="text" placeholder="FROID-001" />
+            <div class="mini">Unique. Exemple : FROID-001, HYDRO-012, CTA-003.</div>
+          </div>
+          <div class="field">
+            <label for="matiere">Matière</label>
+            <select id="matiere">
+              <option>Froid</option>
+              <option>Hydraulique</option>
+              <option>Aéraulique / CTA</option>
+              <option>Électricité industrielle</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="categorie">Catégorie</label>
+            <input id="categorie" type="text" placeholder="Sécurité, Régulation, Filtration..." />
+          </div>
+        </div>
+
+        <div class="grid three" style="margin-top:12px;">
+          <div class="field">
+            <label for="type">Type d’affichage</label>
+            <select id="type">
+              <option value="image">image</option>
+              <option value="text">text</option>
+              <option value="svg">svg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="niveau">Niveau</label>
+            <input id="niveau" type="number" min="1" step="1" value="1" />
+          </div>
+          <div class="field">
+            <label for="tags">Tags</label>
+            <input id="tags" type="text" placeholder="hp, securite, froid" />
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:12px;">
+          <label for="prompt">Question</label>
+          <textarea id="prompt" placeholder="Quel est ce symbole frigorifique ?"></textarea>
+        </div>
+
+        <div class="grid two" style="margin-top:12px;">
+          <div class="field">
+            <label for="choice-0">Réponse 1</label>
+            <input id="choice-0" type="text" />
+          </div>
+          <div class="field">
+            <label for="choice-1">Réponse 2</label>
+            <input id="choice-1" type="text" />
+          </div>
+          <div class="field">
+            <label for="choice-2">Réponse 3</label>
+            <input id="choice-2" type="text" />
+          </div>
+          <div class="field">
+            <label for="choice-3">Réponse 4</label>
+            <input id="choice-3" type="text" />
+          </div>
+        </div>
+
+        <div class="grid two" style="margin-top:12px;">
+          <div class="field">
+            <label for="answer-index">Bonne réponse</label>
+            <select id="answer-index">
+              <option value="0">Réponse 1</option>
+              <option value="1">Réponse 2</option>
+              <option value="2">Réponse 3</option>
+              <option value="3">Réponse 4</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="symbol-text">symbolText</label>
+            <input id="symbol-text" type="text" placeholder="HP, KM, AU..." />
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:12px;">
+          <label for="explanation">Explication</label>
+          <textarea id="explanation" placeholder="Ce symbole correspond à..."></textarea>
+        </div>
+
+        <div class="field" style="margin-top:12px;">
+          <label for="svg-code">Code SVG (si type = svg)</label>
+          <textarea id="svg-code" placeholder='&lt;svg viewBox="0 0 220 100"&gt;...&lt;/svg&gt;'></textarea>
+        </div>
+
+        <div class="grid two" style="margin-top:14px;">
+          <section class="preview-box">
+            <div class="field">
+              <label>Image locale de travail</label>
+              <label class="file-label primary" for="image-file-input">Choisir une image</label>
+              <input id="image-file-input" type="file" accept="image/*" />
+              <div class="mini">
+                L’image choisie sert à l’aperçu. Elle n’est pas copiée automatiquement dans le projet dans cette version.
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="image-src">imageSrc utilisé dans le JSON</label>
+              <input id="image-src" type="text" placeholder="images/froid/pressostat_hp.png" />
+              <div class="mini">Tu peux le laisser automatique puis copier ton image dans le bon dossier du projet.</div>
+            </div>
+
+            <div class="pill-row">
+              <span class="pill">Froid → images/froid/</span>
+              <span class="pill">Hydraulique → images/hydraulique/</span>
+              <span class="pill">CTA → images/cta/</span>
+              <span class="pill">Élec → images/electricite/</span>
+            </div>
+          </section>
+
+          <section class="preview-box">
+            <div class="image-preview" id="image-preview">
+              <div class="empty">Aperçu de l’image sélectionnée</div>
+            </div>
+            <div class="mini" id="image-info">Aucune image locale chargée.</div>
+          </section>
+        </div>
+
+        <div class="toolbar" style="margin-top:16px;">
+          <button id="generate-id-btn" class="btn">Générer un ID</button>
+          <button id="clear-form-btn" class="btn ghost">Vider le formulaire</button>
+          <div class="spacer"></div>
+          <button id="save-question-btn" class="btn primary">Ajouter / mettre à jour</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Base actuelle</h2>
+        <p class="section-sub">Liste des questions chargées dans la base JSON en mémoire.</p>
+
+        <div class="grid two">
+          <div class="field">
+            <label for="filter-matiere">Filtre matière</label>
+            <select id="filter-matiere">
+              <option value="">Toutes</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="search-text">Recherche</label>
+            <input id="search-text" type="text" placeholder="ID, catégorie, texte de la question..." />
+          </div>
+        </div>
+
+        <div class="counter-box">
+          <div class="counter"><div class="top">Questions</div><div id="count-total" class="big">0</div></div>
+          <div class="counter"><div class="top">Froid</div><div id="count-froid" class="big">0</div></div>
+          <div class="counter"><div class="top">Hydraulique</div><div id="count-hydraulique" class="big">0</div></div>
+          <div class="counter"><div class="top">CTA + Élec</div><div id="count-mix" class="big">0</div></div>
+        </div>
+
+        <div class="muted-box">
+          Astuce : clique sur <strong>Modifier</strong> pour recharger une question dans le formulaire, puis réexporte le JSON une fois ta série de changements terminée.
+        </div>
+
+        <div id="question-list" class="question-list" style="margin-top:14px;"></div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const baseTemplate = () => ({
+      meta: {
+        titre: "Quiz Symboles BTS FED",
+        version: "1.0",
+        description: "Base de questions visuelles pour réviser les symboles en froid, hydraulique, CTA et électricité industrielle."
+      },
+      matieres: [
+        { nom: "Froid", categories: [] },
+        { nom: "Hydraulique", categories: [] },
+        { nom: "Aéraulique / CTA", categories: [] },
+        { nom: "Électricité industrielle", categories: [] }
+      ],
+      questions: []
+    });
+
+    let db = baseTemplate();
+    let editingIndex = null;
+    let localImageFileName = "";
+    let localImagePreviewUrl = "";
+    let filterText = "";
+    let filterMatiereValue = "";
+
+    const folderMap = {
+      "Froid": "images/froid/",
+      "Hydraulique": "images/hydraulique/",
+      "Aéraulique / CTA": "images/cta/",
+      "Électricité industrielle": "images/electricite/"
+    };
+
+    const statusEl = document.getElementById("status");
+
+    const metaTitle = document.getElementById("meta-title");
+    const metaVersion = document.getElementById("meta-version");
+    const metaDescription = document.getElementById("meta-description");
+
+    const questionId = document.getElementById("question-id");
+    const matiere = document.getElementById("matiere");
+    const categorie = document.getElementById("categorie");
+    const type = document.getElementById("type");
+    const niveau = document.getElementById("niveau");
+    const tags = document.getElementById("tags");
+    const promptInput = document.getElementById("prompt");
+    const choicesInputs = [0,1,2,3].map(i => document.getElementById(`choice-${i}`));
+    const answerIndex = document.getElementById("answer-index");
+    const symbolText = document.getElementById("symbol-text");
+    const explanation = document.getElementById("explanation");
+    const svgCode = document.getElementById("svg-code");
+    const imageSrc = document.getElementById("image-src");
+
+    const imageFileInput = document.getElementById("image-file-input");
+    const imagePreview = document.getElementById("image-preview");
+    const imageInfo = document.getElementById("image-info");
+    const jsonFileInput = document.getElementById("json-file-input");
+
+    const questionList = document.getElementById("question-list");
+    const filterMatiere = document.getElementById("filter-matiere");
+    const searchText = document.getElementById("search-text");
+
+    const countTotal = document.getElementById("count-total");
+    const countFroid = document.getElementById("count-froid");
+    const countHydraulique = document.getElementById("count-hydraulique");
+    const countMix = document.getElementById("count-mix");
+
+    function setStatus(message, kind = "warn") {
+      statusEl.className = `status ${kind}`;
+      statusEl.innerHTML = message;
+    }
+
+    function slugifyFileName(name) {
+      return name
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, "_")
+        .replace(/[^\w.\-]/g, "")
+        .toLowerCase();
+    }
+
+    function currentFolderForMatiere() {
+      return folderMap[matiere.value] || "images/";
+    }
+
+    function updateSuggestedImageSrc() {
+      if (!localImageFileName) return;
+      const cleanName = slugifyFileName(localImageFileName);
+      imageSrc.value = currentFolderForMatiere() + cleanName;
+    }
+
+    function syncMetaFieldsFromDb() {
+      metaTitle.value = db.meta?.titre ?? "Quiz Symboles BTS FED";
+      metaVersion.value = db.meta?.version ?? "1.0";
+      metaDescription.value = db.meta?.description ?? "";
+    }
+
+    function syncDbMetaFromForm() {
+      db.meta = {
+        titre: metaTitle.value.trim() || "Quiz Symboles BTS FED",
+        version: metaVersion.value.trim() || "1.0",
+        description: metaDescription.value.trim()
+      };
+    }
+
+    function ensureMatieresArray() {
+      const matiereNames = [...new Set([
+        ...(Array.isArray(db.matieres) ? db.matieres.map(m => typeof m === "string" ? m : m.nom).filter(Boolean) : []),
+        ...db.questions.map(q => q.matiere).filter(Boolean)
+      ])];
+
+      db.matieres = matiereNames.map(name => {
+        const categories = [...new Set(
+          db.questions
+            .filter(q => q.matiere === name)
+            .map(q => q.categorie)
+            .filter(Boolean)
+        )];
+        return { nom: name, categories };
+      });
+    }
+
+    function refreshFilterMatiere() {
+      const previous = filterMatiereValue;
+      filterMatiere.innerHTML = '<option value="">Toutes</option>';
+      db.matieres.forEach(m => {
+        const opt = document.createElement("option");
+        opt.value = m.nom;
+        opt.textContent = m.nom;
+        filterMatiere.appendChild(opt);
+      });
+      filterMatiere.value = previous;
+    }
+
+    function updateCounters() {
+      countTotal.textContent = db.questions.length;
+      countFroid.textContent = db.questions.filter(q => q.matiere === "Froid").length;
+      countHydraulique.textContent = db.questions.filter(q => q.matiere === "Hydraulique").length;
+      countMix.textContent = db.questions.filter(q => q.matiere === "Aéraulique / CTA" || q.matiere === "Électricité industrielle").length;
+    }
+
+    function applyFilters(question) {
+      const text = filterText.toLowerCase().trim();
+      const haystack = [
+        question.id,
+        question.matiere,
+        question.categorie,
+        question.prompt,
+        ...(question.choices || [])
+      ].join(" ").toLowerCase();
+
+      const matiereOk = !filterMatiereValue || question.matiere === filterMatiereValue;
+      const textOk = !text || haystack.includes(text);
+      return matiereOk && textOk;
+    }
+
+    function renderQuestionList() {
+      ensureMatieresArray();
+      refreshFilterMatiere();
+      updateCounters();
+
+      const questions = db.questions.filter(applyFilters);
+
+      if (questions.length === 0) {
+        questionList.innerHTML = '<div class="muted-box">Aucune question ne correspond au filtre actuel.</div>';
+        return;
+      }
+
+      questionList.innerHTML = "";
+      questions.forEach(question => {
+        const realIndex = db.questions.findIndex(q => q.id === question.id);
+
+        const card = document.createElement("div");
+        card.className = "question-card";
+
+        const top = document.createElement("div");
+        top.className = "question-meta";
+        top.innerHTML = `
+          <span class="chip">${question.id || "Sans ID"}</span>
+          <span class="chip">${question.matiere || "Sans matière"}</span>
+          <span class="chip">${question.categorie || "Sans catégorie"}</span>
+          <span class="chip">${question.type || "text"}</span>
+        `;
+
+        const title = document.createElement("h3");
+        title.textContent = question.prompt || "Question sans intitulé";
+
+        const answer = document.createElement("div");
+        answer.className = "mini";
+        const answerText = Array.isArray(question.choices) ? question.choices[question.answerIndex] : "";
+        answer.innerHTML = `<strong>Bonne réponse :</strong> ${answerText || "Non définie"}`;
+
+        const actions = document.createElement("div");
+        actions.className = "question-actions";
+
+        const editBtn = document.createElement("button");
+        editBtn.className = "btn";
+        editBtn.textContent = "Modifier";
+        editBtn.addEventListener("click", () => loadQuestionIntoForm(realIndex));
+
+        const deleteBtn = document.createElement("button");
+        deleteBtn.className = "btn danger";
+        deleteBtn.textContent = "Supprimer";
+        deleteBtn.addEventListener("click", () => deleteQuestion(realIndex));
+
+        actions.appendChild(editBtn);
+        actions.appendChild(deleteBtn);
+
+        card.appendChild(top);
+        card.appendChild(title);
+        card.appendChild(answer);
+        card.appendChild(actions);
+
+        questionList.appendChild(card);
+      });
+    }
+
+    function resetImagePreview() {
+      if (localImagePreviewUrl) {
+        URL.revokeObjectURL(localImagePreviewUrl);
+      }
+      localImagePreviewUrl = "";
+      localImageFileName = "";
+      imagePreview.innerHTML = '<div class="empty">Aperçu de l’image sélectionnée</div>';
+      imageInfo.textContent = "Aucune image locale chargée.";
+    }
+
+    function clearForm(keepMeta = true) {
+      editingIndex = null;
+      questionId.value = "";
+      matiere.value = "Froid";
+      categorie.value = "";
+      type.value = "image";
+      niveau.value = 1;
+      tags.value = "";
+      promptInput.value = "";
+      choicesInputs.forEach(input => input.value = "");
+      answerIndex.value = "0";
+      symbolText.value = "";
+      explanation.value = "";
+      svgCode.value = "";
+      imageSrc.value = "";
+      resetImagePreview();
+
+      if (!keepMeta) {
+        syncMetaFieldsFromDb();
+      }
+
+      setStatus("Formulaire prêt pour une nouvelle question.", "warn");
+    }
+
+    function normalizeQuestion(raw) {
+      return {
+        id: raw.id ?? "",
+        matiere: raw.matiere ?? "Froid",
+        categorie: raw.categorie ?? "",
+        type: raw.type ?? "image",
+        imageSrc: raw.imageSrc ?? null,
+        symbolText: raw.symbolText ?? null,
+        svg: raw.svg ?? null,
+        prompt: raw.prompt ?? "",
+        choices: Array.isArray(raw.choices) ? raw.choices.slice(0, 4) : ["", "", "", ""],
+        answerIndex: typeof raw.answerIndex === "number" ? raw.answerIndex : 0,
+        explanation: raw.explanation ?? "",
+        niveau: raw.niveau ?? 1,
+        tags: Array.isArray(raw.tags) ? raw.tags : []
+      };
+    }
+
+    function loadQuestionIntoForm(index) {
+      const q = normalizeQuestion(db.questions[index]);
+      editingIndex = index;
+
+      questionId.value = q.id;
+      matiere.value = q.matiere;
+      categorie.value = q.categorie;
+      type.value = q.type;
+      niveau.value = q.niveau;
+      tags.value = q.tags.join(", ");
+      promptInput.value = q.prompt;
+      choicesInputs.forEach((input, i) => input.value = q.choices[i] ?? "");
+      answerIndex.value = String(q.answerIndex);
+      symbolText.value = q.symbolText || "";
+      explanation.value = q.explanation || "";
+      svgCode.value = q.svg || "";
+      imageSrc.value = q.imageSrc || "";
+      resetImagePreview();
+
+      setStatus(`Question <strong>${q.id || "(sans ID)"}</strong> chargée dans le formulaire pour modification.`, "good");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function deleteQuestion(index) {
+      const q = db.questions[index];
+      const ok = confirm(`Supprimer la question ${q.id || "(sans ID)"} ?`);
+      if (!ok) return;
+
+      db.questions.splice(index, 1);
+      ensureMatieresArray();
+      renderQuestionList();
+      syncDbMetaFromForm();
+      setStatus(`Question <strong>${q.id || "(sans ID)"}</strong> supprimée de la base en mémoire. Pense à réexporter le JSON.`, "warn");
+
+      if (editingIndex === index) {
+        clearForm();
+      }
+    }
+
+    function validateForm() {
+      const id = questionId.value.trim();
+      const category = categorie.value.trim();
+      const questionText = promptInput.value.trim();
+      const choices = choicesInputs.map(input => input.value.trim());
+
+      if (!id) return "L'ID est obligatoire.";
+      if (!category) return "La catégorie est obligatoire.";
+      if (!questionText) return "La question est obligatoire.";
+      if (choices.some(choice => !choice)) return "Les 4 réponses doivent être remplies.";
+
+      if (type.value === "image" && !imageSrc.value.trim()) {
+        return "Pour le type image, remplis imageSrc.";
+      }
+
+      if (type.value === "text" && !symbolText.value.trim()) {
+        return "Pour le type text, remplis symbolText.";
+      }
+
+      if (type.value === "svg" && !svgCode.value.trim()) {
+        return "Pour le type svg, remplis le code SVG.";
+      }
+
+      const duplicateIndex = db.questions.findIndex((q, idx) => q.id === id && idx !== editingIndex);
+      if (duplicateIndex !== -1) {
+        return "Cet ID existe déjà dans la base.";
+      }
+
+      return null;
+    }
+
+    function readFormQuestion() {
+      return {
+        id: questionId.value.trim(),
+        matiere: matiere.value,
+        categorie: categorie.value.trim(),
+        type: type.value,
+        imageSrc: type.value === "image" ? (imageSrc.value.trim() || null) : null,
+        symbolText: type.value === "text" ? (symbolText.value.trim() || null) : null,
+        svg: type.value === "svg" ? (svgCode.value.trim() || null) : null,
+        prompt: promptInput.value.trim(),
+        choices: choicesInputs.map(input => input.value.trim()),
+        answerIndex: Number(answerIndex.value),
+        explanation: explanation.value.trim(),
+        niveau: Number(niveau.value) || 1,
+        tags: tags.value.split(",").map(t => t.trim()).filter(Boolean)
+      };
+    }
+
+    function saveQuestion() {
+      syncDbMetaFromForm();
+
+      const error = validateForm();
+      if (error) {
+        setStatus(error, "bad");
+        return;
+      }
+
+      const q = readFormQuestion();
+
+      if (editingIndex === null) {
+        db.questions.push(q);
+        setStatus(`Question <strong>${q.id}</strong> ajoutée. Pense à exporter le JSON après ta série de modifications.`, "good");
+      } else {
+        db.questions[editingIndex] = q;
+        setStatus(`Question <strong>${q.id}</strong> mise à jour. Pense à exporter le JSON.`, "good");
+      }
+
+      ensureMatieresArray();
+      renderQuestionList();
+      clearForm(true);
+    }
+
+    function generateId() {
+      const prefixMap = {
+        "Froid": "FROID",
+        "Hydraulique": "HYDRO",
+        "Aéraulique / CTA": "CTA",
+        "Électricité industrielle": "ELEC"
+      };
+
+      const prefix = prefixMap[matiere.value] || "Q";
+      const used = db.questions
+        .map(q => q.id || "")
+        .filter(id => id.startsWith(prefix + "-"))
+        .map(id => Number(id.split("-")[1]))
+        .filter(n => Number.isFinite(n));
+
+      const next = (used.length ? Math.max(...used) : 0) + 1;
+      questionId.value = `${prefix}-${String(next).padStart(3, "0")}`;
+      setStatus(`ID généré : <strong>${questionId.value}</strong>`, "good");
+    }
+
+    function exportJson() {
+      syncDbMetaFromForm();
+      ensureMatieresArray();
+
+      const dataStr = JSON.stringify(db, null, 2);
+      const blob = new Blob([dataStr], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "questions.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      setStatus("questions.json exporté. Remplace ensuite le fichier de ton projet par cette nouvelle version.", "good");
+    }
+
+    function createNewBase() {
+      db = baseTemplate();
+      syncMetaFieldsFromDb();
+      clearForm();
+      ensureMatieresArray();
+      renderQuestionList();
+      setStatus("Nouvelle base vide créée en mémoire. Tu peux maintenant ajouter tes premières questions.", "good");
+    }
+
+    async function loadJsonFile(file) {
+      try {
+        const text = await file.text();
+        const parsed = JSON.parse(text);
+
+        if (!parsed || !Array.isArray(parsed.questions)) {
+          throw new Error("Le fichier JSON ne contient pas de tableau questions.");
+        }
+
+        db = {
+          meta: {
+            titre: parsed.meta?.titre ?? "Quiz Symboles BTS FED",
+            version: parsed.meta?.version ?? "1.0",
+            description: parsed.meta?.description ?? ""
+          },
+          matieres: Array.isArray(parsed.matieres) ? parsed.matieres : [],
+          questions: parsed.questions.map(normalizeQuestion)
+        };
+
+        syncMetaFieldsFromDb();
+        clearForm();
+        ensureMatieresArray();
+        renderQuestionList();
+        setStatus(`<strong>${db.questions.length}</strong> question(s) chargée(s) depuis le fichier JSON.`, "good");
+      } catch (error) {
+        console.error(error);
+        setStatus("Impossible de lire ce fichier JSON. Vérifie sa structure.", "bad");
+      }
+    }
+
+    metaTitle.addEventListener("input", syncDbMetaFromForm);
+    metaVersion.addEventListener("input", syncDbMetaFromForm);
+    metaDescription.addEventListener("input", syncDbMetaFromForm);
+
+    matiere.addEventListener("change", () => {
+      updateSuggestedImageSrc();
+    });
+
+    document.getElementById("new-base-btn").addEventListener("click", createNewBase);
+    document.getElementById("save-question-btn").addEventListener("click", saveQuestion);
+    document.getElementById("clear-form-btn").addEventListener("click", () => clearForm());
+    document.getElementById("generate-id-btn").addEventListener("click", generateId);
+    document.getElementById("export-json-btn").addEventListener("click", exportJson);
+
+    jsonFileInput.addEventListener("change", (event) => {
+      const file = event.target.files?.[0];
+      if (file) loadJsonFile(file);
+    });
+
+    imageFileInput.addEventListener("change", (event) => {
+      const file = event.target.files?.[0];
+      if (!file) return;
+
+      if (localImagePreviewUrl) {
+        URL.revokeObjectURL(localImagePreviewUrl);
+      }
+
+      localImageFileName = file.name;
+      localImagePreviewUrl = URL.createObjectURL(file);
+      imagePreview.innerHTML = `<img src="${localImagePreviewUrl}" alt="Aperçu image" />`;
+      imageInfo.textContent = `${file.name} — ${Math.round(file.size / 1024)} Ko`;
+      updateSuggestedImageSrc();
+
+      if (type.value !== "image") {
+        type.value = "image";
+      }
+
+      setStatus("Image locale chargée pour l’aperçu. Pense à copier le vrai fichier dans le dossier images/ de ton projet.", "good");
+    });
+
+    filterMatiere.addEventListener("change", () => {
+      filterMatiereValue = filterMatiere.value;
+      renderQuestionList();
+    });
+
+    searchText.addEventListener("input", () => {
+      filterText = searchText.value;
+      renderQuestionList();
+    });
+
+    createNewBase();
+  </script>
+</body>
+</html>
